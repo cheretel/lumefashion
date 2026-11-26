@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="web_standard" name="shell-type">
+  <title>LUMÉ — Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" data-path="home" href="#">
+        <img alt="LUMÉ Logo" src="https://lh3.googleusercontent.com/aida/ALJJyrDWuvQiVk7eEchjZUnj67QpHELe2F0hZZY6_-f3OTbZs0NAp0t5eo8ZCeBiVt3IE_bJHsJPG7GPBaTswTA2xtRFRi87MOUcCVwb6Q2jQGeF1G9zkmLIwBsKxe6757FyVL2pG7JBRKFh6OJvrH6o3Tqpfqi627PgF3ZysZ2vp2-ZJEOI4iYy5j9XzMxgO2rQr-oFfK_0fDohc7QzPvZJ4eFsoYLeDOPEm9URRsW6434">
+        <span class="brand__name">LUMÉ.</span>
+      </a>
+      <nav class="nav">
+        <a class="nav__link" data-path="home" href="/">Home</a>
+        <a class="nav__link" data-path="collection" href="/collection.html">Collection</a>
+        <a class="nav__link" data-path="product-detail" href="/product-detail.html">Product Detail</a>
+        <a class="nav__link" data-path="about" href="/about.html">About</a>
+        <a class="nav__link" data-path="contact" href="/contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Search"><span class="icon">search</span></button>
+        <button class="icon-btn" type="button" aria-label="Wishlist"><span class="icon">favorite</span></button>
+        <button class="icon-btn" type="button" aria-label="Shopping Bag">
+          <span class="icon">shopping_bag</span>
+          <span class="badge-count">2</span>
+        </button>
+        <img alt="Profile" class="avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1rXtaf2pdm7uitG0J1LmJMPRaZEvmwPsFsKGLTiRNKaLch1GpUoZQZsYHVeeflSCPC6Yrv_FG_sJjqpGgsxR2FKxlGg1zxwQNep8u7-e7To44kG_Uv0je9fjCs9Dkn8fFi5H0M203rSEDvGDCw7ECqJHBQfeohixasgykq2IDu83sTnBQASY9N0YeKawTqSzgFczipg_BP_jRrTcNPmjYVDmZraVxOMKgxU-etgQ">
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="flex flex-col">
+
+      <!-- ============ NOTICE BAR ============ -->
+      <div class="notice-bar">
+        <div class="notice-bar__inner">
+          <span class="notice-bar__dot"></span>
+          <span>Private Atelier Appointments • Curated 1-on-1 Consultations in Jakarta &amp; Bandung</span>
+        </div>
+      </div>
+
+      <!-- ============ CONTACT INTRO ============ -->
+      <section class="contact-intro">
+        <div class="contact-intro__inner">
+          <div class="contact-intro__row">
+            <div class="contact-intro__text">
+              <div class="contact-intro__eyebrow">
+                <span class="contact-intro__eyebrow-text is-accent">Client Services &amp; Atelier</span>
+                <span class="contact-intro__eyebrow-sep"></span>
+                <span class="contact-intro__eyebrow-text">LUMÉ Salon</span>
+              </div>
+              <h1 class="contact-intro__title">
+                We'd Love to <em>Hear From You.</em>
+              </h1>
+              <p class="contact-intro__desc">
+                Untuk konsultasi ukuran khusus, janji temu private atelier, maupun pertanyaan pemesanan, tim concierge kami siap melayani Anda dengan perhatian personal seutuhnya.
+              </p>
+            </div>
+
+            <div class="contact-intro__meta">
+              <div class="contact-intro__meta-row">
+                <span class="icon">schedule</span>
+                <span>Concierge Response Time: Under 2 Hours</span>
+              </div>
+              <div class="flex items-center gap-sm">
+                <span class="status-dot"></span>
+                <span class="status-label">Concierge Desk Live</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT GRID ============ -->
+      <section class="contact-section">
+        <div class="contact-section__inner">
+          <div class="contact-grid">
+
+            <!-- LEFT: Form -->
+            <div class="contact-grid__form">
+              <div class="contact-form-card">
+                <div class="contact-form-card__head">
+                  <span class="contact-form-card__eyebrow">Direct Correspondence</span>
+                  <h2 class="contact-form-card__title">Inquiry &amp; Private Appointment</h2>
+                  <p class="contact-form-card__desc">Silakan lengkapi formulir di bawah ini. Concierge kami akan mengonfirmasi janji temu Anda melalui WhatsApp atau email resmi dalam 120 menit.</p>
+                </div>
+
+                <form class="form-stack" id="lume-concierge-form">
+                  <!-- Full Name -->
+                  <div class="form-field">
+                    <label class="form-label" for="fullName">Full Name / Nama Lengkap <span class="form-label__req">*</span></label>
+                    <input class="form-input" id="fullName" placeholder="e.g. Raden Ayu Saraswati" required type="text">
+                  </div>
+
+                  <!-- Email + Phone -->
+                  <div class="form-row">
+                    <div class="form-field">
+                      <label class="form-label" for="emailAddr">Email Address <span class="form-label__req">*</span></label>
+                      <input class="form-input" id="emailAddr" placeholder="saraswati@domain.com" required type="email">
+                    </div>
+                    <div class="form-field">
+                      <label class="form-label" for="phoneWa">Phone Number / WhatsApp <span class="form-label__req">*</span></label>
+                      <input class="form-input" id="phoneWa" placeholder="+62 812-xxxx-xxxx" required type="tel">
+                    </div>
+                  </div>
+
+                  <!-- Topic chips -->
+                  <div class="form-field">
+                    <label class="form-label">Inquiry Nature / Topik Konsultasi</label>
+                    <div class="topic-chips" id="topic-selector">
+                      <button class="topic-chip is-active" data-topic="Personal Styling" type="button">Personal Styling</button>
+                      <button class="topic-chip" data-topic="Private Atelier" type="button">Atelier Visit</button>
+                      <button class="topic-chip" data-topic="Order Assistance" type="button">Order Support</button>
+                      <button class="topic-chip" data-topic="Press &amp; Partnership" type="button">Press &amp; Salon</button>
+                    </div>
+                    <input id="selectedTopicInput" type="hidden" value="Personal Styling">
+                  </div>
+
+                  <!-- Schedule picker -->
+                  <div class="schedule-picker">
+                    <div class="schedule-picker__head">
+                      <div class="schedule-picker__title">
+                        <span class="icon">calendar_month</span>
+                        <span>Preferred Appointment Schedule (Optional)</span>
+                      </div>
+                      <span class="schedule-picker__hint">Senopati or Progo Atelier</span>
+                    </div>
+                    <div class="schedule-picker__grid">
+                      <div class="schedule-picker__field">
+                        <label class="form-label" for="visitDate">Preferred Date</label>
+                        <input class="form-input" id="visitDate" type="date">
+                      </div>
+                      <div class="schedule-picker__field">
+                        <label class="form-label" for="visitTime">Time Slot (WIB)</label>
+                        <select class="form-select" id="visitTime">
+                          <option value="">Select a preferred window</option>
+                          <option value="11:00 - 13:00">11:00 – 13:00 WIB (Morning Light Session)</option>
+                          <option value="14:00 - 16:00">14:00 – 16:00 WIB (Midday Fitting &amp; Tea)</option>
+                          <option value="16:30 - 18:30">16:30 – 18:30 WIB (Sunset Atelier Consultation)</option>
+                          <option value="19:00 - 20:30">19:00 – 20:30 WIB (Private Salon After-Hours)</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Message -->
+                  <div class="form-field">
+                    <label class="form-label" for="messageText">Message or Specific Fitting Requests</label>
+                    <textarea class="form-textarea" id="messageText" rows="4" placeholder="Ceritakan detail busana yang Anda incar, kebutuhan ukuran tailored, siluet yang diinginkan, atau pertanyaan terkait pengiriman..."></textarea>
+                  </div>
+
+                  <!-- Actions -->
+                  <div class="form-actions">
+                    <button class="form-actions__btn" type="submit">
+                      <span>Send Message / Book Consultation</span>
+                      <span class="icon">arrow_forward</span>
+                    </button>
+                    <p class="form-actions__note">Kami menghargai privasi Anda. Data personal hanya dipakai untuk komunikasi fitting eksklusif LUMÉ.</p>
+                  </div>
+                </form>
+
+                <!-- Success banner -->
+                <div class="form-success" id="form-success-banner">
+                  <div class="form-success__inner">
+                    <span class="icon">verified</span>
+                    <div>
+                      <h4 class="form-success__title">Permintaan Anda Telah Diterima</h4>
+                      <p class="form-success__desc">Terima kasih atas kepercayaannya. Concierge Salon LUMÉ akan segera menghubungi Anda melalui nomor WhatsApp yang dicantumkan untuk konfirmasi jadwal private appointment.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT: Details -->
+            <div class="contact-grid__details contact-details">
+
+              <!-- VIP Stylist Card -->
+              <div class="stylist-card">
+                <div class="stylist-card__head">
+                  <img alt="Siti Karina Wijaya" class="stylist-card__avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMWVrllJGyDGki1qpwH_4UDAaPm4hCsH1HRo_mLtsk05HJx2zQd8F0vCzOAKXtBaO6_4GD7kTv5TzTUyFXHX252SIrbw5EFLPkVPxA6SJIDSHssR6TD1xT6dhppGc63VRTAPOkIbji7LIsrXs-ib8Hwj_-xCZ3ePJhoE_v_q08a4dfHXK-DwCpHRqaHFcSTgOeK8LSUL6kUApd4ko47OcT0jNyyITxvdDegqSa9-s">
+                  <div>
+                    <span class="stylist-card__role">Head of Client Experience</span>
+                    <h3 class="stylist-card__name">Siti Karina Wijaya</h3>
+                    <p class="stylist-card__desc">Bespoke Fit Specialist &amp; Sartorial Advisor</p>
+                  </div>
+                </div>
+                <div class="stylist-card__advisory">
+                  <span class="stylist-card__advisory-label">Direct Advisory</span>
+                  <a class="stylist-card__advisory-link" href="https://wa.me/6281123455863?text=Halo%20LUMÉ,%20saya%20ingin%20konsultasi%20styling%20personal." target="_blank">
+                    <span>Instant Chat</span>
+                    <span class="icon">north_east</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Immediate Care channels -->
+              <div class="contact-channel">
+                <div class="contact-channel__head">
+                  <span class="contact-channel__eyebrow">Immediate Care</span>
+                  <span class="contact-channel__hours">09:00 - 21:00 WIB</span>
+                </div>
+
+                <a class="channel-cta" href="https://wa.me/6281123455863" target="_blank">
+                  <div class="channel-cta__body">
+                    <span class="icon channel-cta__icon">chat</span>
+                    <div>
+                      <span class="channel-cta__label">Direct WhatsApp Concierge</span>
+                      <span class="channel-cta__value">+62 811-2345-LUME</span>
+                    </div>
+                  </div>
+                  <span class="icon channel-cta__arrow">arrow_forward</span>
+                </a>
+
+                <div class="channel-row">
+                  <div class="channel-row__body">
+                    <span class="icon channel-row__icon">mail</span>
+                    <div>
+                      <span class="channel-row__label">Official Correspondence</span>
+                      <span class="channel-row__value">concierge@lume-atelier.com</span>
+                    </div>
+                  </div>
+                  <button class="channel-row__copy" type="button" onclick="copyEmailToClipboard(this)">Copy</button>
+                </div>
+              </div>
+
+              <!-- Flagship Jakarta -->
+              <div class="atelier-card">
+                <div class="atelier-card__head">
+                  <span class="atelier-card__title">Flagship Atelier &amp; Fitting Salon</span>
+                  <span class="atelier-card__city">Jakarta Selatan</span>
+                </div>
+                <p class="atelier-card__addr">Jl. Senopati No. 42, Kebayoran Baru, Jakarta Selatan 12190</p>
+                <div class="atelier-card__hours">
+                  <span class="icon">calendar_today</span>
+                  <span>Monday – Sunday: 10:00 – 20:00 WIB</span>
+                </div>
+                <div class="atelier-card__actions">
+                  <a class="atelier-card__link" href="https://maps.google.com/?q=Senopati+Jakarta" target="_blank">
+                    <span>Get Directions</span>
+                    <span class="icon">directions</span>
+                  </a>
+                  <span class="atelier-card__dot">•</span>
+                  <span class="atelier-card__hint">Valet Parking Available</span>
+                </div>
+              </div>
+
+              <!-- Bandung Studio -->
+              <div class="atelier-card">
+                <div class="atelier-card__head">
+                  <span class="atelier-card__title">Design Studio &amp; Tailoring Archive</span>
+                  <span class="atelier-card__city">Bandung</span>
+                </div>
+                <p class="atelier-card__addr">Jl. Progo No. 18, Citarum, Riau, Bandung 40115</p>
+                <div class="atelier-card__hours">
+                  <span class="icon">calendar_today</span>
+                  <span>Tuesday – Saturday: 11:00 – 19:00 WIB (By Private Booking)</span>
+                </div>
+                <div class="atelier-card__actions">
+                  <a class="atelier-card__link" href="https://maps.google.com/?q=Jl+Progo+Bandung" target="_blank">
+                    <span>View Map</span>
+                    <span class="icon">near_me</span>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ATELIER SPACES ============ -->
+      <section class="atelier-spaces">
+        <div class="atelier-spaces__inner">
+          <div class="atelier-spaces__head">
+            <div>
+              <span class="team__eyebrow">Atmosphere &amp; Sanctuaries</span>
+              <h2 class="atelier-spaces__title">The Atelier Spaces</h2>
+            </div>
+            <p class="atelier-spaces__desc">Setiap sudut butik dirancang hening dan privat, memastikan eksplorasi kain linen Italia, sutra organik, dan wol berbobot nyaman tanpa tergesa-gesa.</p>
+          </div>
+
+          <div class="bento">
+            <!-- Main -->
+            <div class="bento__main">
+              <img alt="Flagship Senopati Interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMICcnBoJ4M4dpO24f3WUmutkABG3wVvdQmTD1RgIJZNgp8Sbh3wWW1skd3rgOFAcQyACPgrj6rszKwvATRlZjkUJkz5O3ud_34ukBVQtJookVhsIPCq8QpHvMDEcgoDoJhHCBZ2sHDZt74Mma2N8uNE1PqUB3HW0leabEyuLbIqy9Bro0e3BoMtIk0m9KBV7f3yDDmxlTM8JeYQQuPUewRZlLjZhxS9rGv7LDR6E">
+              <div class="bento__scrim bento__scrim--dark"></div>
+              <div class="bento__caption">
+                <span class="bento__eyebrow bento__eyebrow--lg">Flagship Senopati</span>
+                <h3 class="bento__title">Main Salon &amp; Ready-to-Wear Gallery</h3>
+                <p class="bento__desc">Ruang pamer lapang dengan pencahayaan alami difus untuk apresiasi tekstur bahan murni.</p>
+              </div>
+            </div>
+
+            <!-- Stacked -->
+            <div class="bento__stack">
+              <div class="bento__small">
+                <img alt="Fitting Sanctuary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiCH5xySyHYP_V09Px0GyUSa8IuuB-U7ndSCTOwtyPQUJsT627tp9IdtiDJeN6FhXUZ6udLFoNfAeDltv3n21psDU4FVEZrDib7Am8UiR2PPxU1yhNwFrI0GcS9WrXc3Jw_DRkR831chDcX44F-f4hDW08eieerkaeWX6fDV1ycGZ6L-nRqnFKeYiX8364kDwXfse_LBvK7j9XAzYFFxL5Fh8ma9xcEr0ahV0XR_E">
+                <div class="bento__scrim"></div>
+                <div class="bento__caption bento__caption--sm">
+                  <span class="bento__eyebrow">Private Suite</span>
+                  <h4 class="bento__title bento__title--sm">The Fitting Sanctuary</h4>
+                </div>
+              </div>
+              <div class="bento__small">
+                <img alt="Tailoring Workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqsX8bw9rL-6IKozno87DY_akQ1QIfQzwwFEQuUvbcJ3J6vh3hu2AGwCT5gjwZEjjZZk5Hv0CZ-US0v62YZwJFGHiJM1Cva8I6zyOeSSSbEFyZY3DFOK_nrxWjCpwN-NFxeN0mnYVsqHx2H7nK6eF4hMlYRYJR7qxkHQwQUX7PDO8ffbDVDhuaPTuFk9Xka9GfV_Yr48vllX-zSTrv2mveF-pjAl_7Tm2oJ7PvZw4">
+                <div class="bento__scrim"></div>
+                <div class="bento__caption bento__caption--sm">
+                  <span class="bento__eyebrow">Progo Bandung</span>
+                  <h4 class="bento__title bento__title--sm">Tailoring Workshop &amp; Swatch Archive</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Amenities -->
+          <div class="amenities">
+            <div class="amenity-card">
+              <span class="icon">local_cafe</span>
+              <span class="amenity-card__title">Specialty Tea &amp; Coffee</span>
+              <span class="amenity-card__desc">Curated single-origin pour-overs</span>
+            </div>
+            <div class="amenity-card">
+              <span class="icon">straighten</span>
+              <span class="amenity-card__title">Custom In-House Tailor</span>
+              <span class="amenity-card__desc">Precise length &amp; silhouette adjustments</span>
+            </div>
+            <div class="amenity-card">
+              <span class="icon">lock</span>
+              <span class="amenity-card__title">Complete Privacy</span>
+              <span class="amenity-card__desc">Closed-door sessions upon request</span>
+            </div>
+            <div class="amenity-card">
+              <span class="icon">local_shipping</span>
+              <span class="amenity-card__title">Same-Day White Glove</span>
+              <span class="amenity-card__desc">Direct Jakarta courier to residence</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="faq-section">
+        <div class="faq-section__inner">
+          <div class="faq-section__head">
+            <span class="faq-section__eyebrow">Client Inquiries</span>
+            <h2 class="faq-section__title">Frequently Asked Questions</h2>
+            <p class="faq-section__desc">Pedoman layanan mengenai pengiriman seluruh Nusantara, penyesuaian ukuran (custom alterations), dan kebijakan pengembalian kurasi LUMÉ.</p>
+          </div>
+
+          <div class="faq-list" id="lume-faq-accordion">
+
+            <div class="faq-item">
+              <button class="faq-item__trigger" type="button">
+                <span class="faq-item__question">Berapa estimasi waktu pengiriman ke kota-kota di Indonesia?</span>
+                <span class="icon faq-item__icon">expand_more</span>
+              </button>
+              <div class="faq-item__content">
+                <p>Untuk area Jabodetabek, kami menyediakan opsi <em>Same-Day White-Glove Delivery</em> atau ekspedisi reguler 1-2 hari kerja. Pengiriman ke kota-kota besar di Pulau Jawa (Bandung, Surabaya, Yogyakarta) memakan waktu 2-3 hari kerja, sedangkan luar Jawa (Bali, Medan, Makassar, Balikpapan) berkisar antara 3-5 hari kerja dengan asuransi penuh dan kemasan protektif bebas debu.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-item__trigger" type="button">
+                <span class="faq-item__question">Apakah LUMÉ menyediakan layanan alterasi atau custom measurements?</span>
+                <span class="icon faq-item__icon">expand_more</span>
+              </button>
+              <div class="faq-item__content">
+                <p>Ya. Setiap pembelian busana siluet tailoring (blazer, celana berpotongan lebar, dan mantel) berhak atas satu kali konsultasi fitting cuma-cuma di Flagship Senopati atau Progo Bandung. Tim master tailor kami dapat menyesuaikan panjang keliman, lingkar pinggang, atau bahu agar pas sempurna dengan proporsi tubuh Anda.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-item__trigger" type="button">
+                <span class="faq-item__question">Bagaimana prosedur pemesanan untuk pengiriman mancanegara (International Shipping)?</span>
+                <span class="icon faq-item__icon">expand_more</span>
+              </button>
+              <div class="faq-item__content">
+                <p>Kami melayani pengiriman internasional dengan DHL Express ke Singapura, Malaysia, Australia, Jepang, dan Amerika Serikat. Pajak impor dan bea cukai tujuan dapat dihitung langsung atau diatur melalui concierge kami. Silakan hubungi <code>concierge@lume-atelier.com</code> untuk asistensi invoice mata uang USD atau SGD.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-item__trigger" type="button">
+                <span class="faq-item__question">Bagaimana syarat dan ketentuan penukaran ukuran (Exchange Policy)?</span>
+                <span class="icon faq-item__icon">expand_more</span>
+              </button>
+              <div class="faq-item__content">
+                <p>Penukaran ukuran dapat dilakukan dalam tenggang waktu 7 (tujuh) hari kalender sejak paket diterima. Produk harus dalam kondisi asali: belum pernah dicuci, bebas aroma/parfum tambahan, label tag kurasi masih terpasang utuh, beserta packaging kain linen LUMÉ. Concierge kami akan menjadwalkan penjemputan kurir untuk kenyamanan Anda.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="faq-prompt">
+            <p>Punya pertanyaan spesifik mengenai material kain atau reservasi private trunk show?</p>
+            <a href="https://wa.me/6281123455863" target="_blank">
+              <span>Chat Langsung dengan Stylist Salon</span>
+              <span class="icon">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__col--brand flex flex-col justify-between gap-md">
+          <div>
+            <span class="footer__brand-name">LUMÉ.</span>
+            <p class="footer__desc">An intimate luxury editorial house crafting mindful sartorial investments. Dedicated to understated permanence, deliberate craftsmanship, and unhurried design.</p>
+          </div>
+          <div>
+            <span class="footer__heading">The Atelier Letter</span>
+            <p class="footer__desc" style="color: var(--color-footer-dim);">Curated seasonal releases, private salons, and design notes.</p>
+            <form class="footer__input-group">
+              <input class="footer__input" type="email" placeholder="Enter your email address">
+              <button class="footer__submit" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer__col--explore">
+          <span class="footer__heading">Explore</span>
+          <ul class="footer__list">
+            <li><a data-path="home" href="#">Home</a></li>
+            <li><a data-path="collection" href="#">Collection</a></li>
+            <li><a data-path="lookbook" href="#">Lookbook</a></li>
+            <li><a data-path="journal" href="#">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer__col--care">
+          <span class="footer__heading">Customer Care</span>
+          <ul class="footer__list">
+            <li><a data-path="shipping" href="#">Shipping &amp; Delivery</a></li>
+            <li><a data-path="returns" href="#">Exchanges &amp; Returns</a></li>
+            <li><a data-path="size-guide" href="#">Size &amp; Fit Guide</a></li>
+            <li><a data-path="order-status" href="#">Order Status &amp; Tracking</a></li>
+          </ul>
+        </div>
+        <div class="footer__col--legal">
+          <span class="footer__heading">Legal &amp; Company</span>
+          <ul class="footer__list">
+            <li><a data-path="privacy-policy" href="#">Privacy Policy</a></li>
+            <li><a data-path="terms" href="#">Terms of Service</a></li>
+            <li><a data-path="sustainability" href="#">Sustainability Commitment</a></li>
+          </ul>
+          <div style="padding-top: var(--space-md);">
+            <span class="footer__heading" style="color: var(--color-footer-dim); margin-bottom: var(--space-xs);">Connect</span>
+            <div class="footer__socials">
+              <a href="#"><span class="icon">public</span></a>
+              <a href="#"><span class="icon">camera</span></a>
+              <a href="#"><span class="icon">mail</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 LUMÉ. All rights reserved. Made with style &amp; passion.</p>
+        <div class="footer__cities">
+          <span>Paris</span><span>Milan</span><span>New York</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Topic chips
+      var selector = document.getElementById('topic-selector');
+      var hidden = document.getElementById('selectedTopicInput');
+      if (selector) {
+        selector.querySelectorAll('.topic-chip').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            selector.querySelectorAll('.topic-chip').forEach(function (b) { b.classList.remove('is-active'); });
+            btn.classList.add('is-active');
+            if (hidden) hidden.value = btn.dataset.topic || '';
+          });
+        });
+      }
+
+      // FAQ accordion
+      document.querySelectorAll('.faq-item__trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var item = trigger.closest('.faq-item');
+          var content = item.querySelector('.faq-item__content');
+          var isOpen = item.classList.contains('is-open');
+
+          // Close all
+          document.querySelectorAll('.faq-item').forEach(function (i) {
+            i.classList.remove('is-open');
+            var c = i.querySelector('.faq-item__content');
+            if (c) c.style.maxHeight = '0px';
+          });
+
+          if (!isOpen) {
+            item.classList.add('is-open');
+            content.style.maxHeight = content.scrollHeight + 'px';
+          }
+        });
+      });
+
+      // Form submit
+      var form = document.getElementById('lume-concierge-form');
+      var banner = document.getElementById('form-success-banner');
+      if (form && banner) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          banner.classList.add('is-visible');
+          banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          form.querySelectorAll('input:not([type=hidden]), textarea, select').forEach(function (i) { i.disabled = true; });
+          var submitBtn = form.querySelector('button[type=submit]');
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span>Permintaan Terkirim</span> <span class="icon">check</span>';
+          }
+        });
+      }
+
+      // Copy email
+      window.copyEmailToClipboard = function (btn) {
+        navigator.clipboard.writeText('concierge@lume-atelier.com').then(function () {
+          var originalText = btn.textContent;
+          btn.textContent = 'Copied!';
+          btn.style.color = 'var(--color-primary)';
+          setTimeout(function () {
+            btn.textContent = originalText;
+            btn.style.color = '';
+          }, 2000);
+        });
+      };
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="web_standard" name="shell-type">
+  <title>LUMÉ — Tailored Silk Lapel Blazer</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" data-path="home" href="#">
+        <img alt="LUMÉ Logo" src="https://lh3.googleusercontent.com/aida/ALJJyrDWuvQiVk7eEchjZUnj67QpHELe2F0hZZY6_-f3OTbZs0NAp0t5eo8ZCeBiVt3IE_bJHsJPG7GPBaTswTA2xtRFRi87MOUcCVwb6Q2jQGeF1G9zkmLIwBsKxe6757FyVL2pG7JBRKFh6OJvrH6o3Tqpfqi627PgF3ZysZ2vp2-ZJEOI4iYy5j9XzMxgO2rQr-oFfK_0fDohc7QzPvZJ4eFsoYLeDOPEm9URRsW6434">
+        <span class="brand__name">LUMÉ.</span>
+      </a>
+      <nav class="nav">
+        <a class="nav__link" data-path="home" href="/">Home</a>
+        <a class="nav__link" data-path="collection" href="/collection.html">Collection</a>
+        <a class="nav__link" data-path="product-detail" href="/product-detail.html">Product Detail</a>
+        <a class="nav__link" data-path="about" href="/about.html">About</a>
+        <a class="nav__link" data-path="contact" href="/contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Search"><span class="icon">search</span></button>
+        <button class="icon-btn" type="button" aria-label="Wishlist"><span class="icon">favorite</span></button>
+        <button class="icon-btn" type="button" aria-label="Shopping Bag">
+          <span class="icon">shopping_bag</span>
+          <span class="badge-count">2</span>
+        </button>
+        <img alt="Profile" class="avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1rXtaf2pdm7uitG0J1LmJMPRaZEvmwPsFsKGLTiRNKaLch1GpUoZQZsYHVeeflSCPC6Yrv_FG_sJjqpGgsxR2FKxlGg1zxwQNep8u7-e7To44kG_Uv0je9fjCs9Dkn8fFi5H0M203rSEDvGDCw7ECqJHBQfeohixasgykq2IDu83sTnBQASY9N0YeKawTqSzgFczipg_BP_jRrTcNPmjYVDmZraVxOMKgxU-etgQ">
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="flex flex-col">
+
+      <!-- ============ BREADCRUMB + EDITION PILL ============ -->
+      <section class="pdp-top">
+        <div class="pdp-top__row">
+          <nav aria-label="Breadcrumb" class="breadcrumb breadcrumb--sm">
+            <a href="#">Home</a>
+            <span class="breadcrumb__sep">/</span>
+            <a href="#">Collection</a>
+            <span class="breadcrumb__sep">/</span>
+            <a href="#">Outerwear</a>
+            <span class="breadcrumb__sep">/</span>
+            <span class="breadcrumb__current">Silk Lapel Blazer</span>
+          </nav>
+          <div class="edition-pill">
+            <span class="status-dot" style="background-color: var(--color-secondary);"></span>
+            Editions Limited • 24 Pieces Remaining
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PDP GRID ============ -->
+      <section class="pdp">
+        <div class="pdp__grid">
+
+          <!-- ============ GALLERY ============ -->
+          <div class="pdp__gallery gallery">
+
+            <div class="gallery__main-wrap">
+              <!-- Thumbnails -->
+              <div class="gallery__thumbs">
+                <button class="gallery__thumb is-active" type="button" onclick="switchMainImage(0, this)">
+                  <img alt="Blazer front" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7yM4zy6BZFkA3xb-rnmJNSs7SH9DqMYoxT-SDt1nT7SPyUK6nIav_z-AS7gyADXei_zHkMTbHFvUSMBnTueE6pkbGCEE9DfqB-NeKdqNDN1DeTUKkG2UN2W82ri5J9XoCbI3DjZNgkzo4p-yYiRUC_uTHPJP4pN5dTSE-annqkywLUpn14SxqLF_aKbS18sPsZXZnQcpsiEqTafWTenUlTUPVBDNp2jyr4K4F9G8">
+                </button>
+                <button class="gallery__thumb" type="button" onclick="switchMainImage(1, this)">
+                  <img alt="Lapel detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABbtM9Vhn9W-HTMpK-SeaQZCooPCpwuqFLjfW8bu8O2Crfxxm_-dd03luam_h4OMipxUqVRkilBim25w9QpXx0hkCPAzTRZshFW12DyhIeriRBQOnLqL5Y93VSOjtfDmCm04hMDS5nHJzOCmGxP05NMFX_QGHXsTBx_GVzMZaCJOiNFfUGMHjg2xDBX4ivnez3XXfwJ5X6gNh3zWiaCWJ4zaA4KRSRVN9niAG2wSA">
+                </button>
+                <button class="gallery__thumb" type="button" onclick="switchMainImage(2, this)">
+                  <img alt="Back view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVM66v9kXRuApxJO-NfvGju20-yCGUWMDR1TmU14-fstVP_FFty8bcRAf8DPgW1RU8wSB5UH5yna-LnmE0A1KSCNGbdNABx7uz_bszNcOJBh_E7CuIBJPh1U-iotf2lug7pcVWNylcQWbJ01ziqwqaGhDdrYxxxUg4_PKOVgJg2mMzJPW8NEcQNGDNj55yzZhveHiQZscuYP5ajEhqyQJhAYQptznbpuXNmqmLCvc">
+                </button>
+                <button class="gallery__thumb" type="button" onclick="switchMainImage(3, this)">
+                  <img alt="Styled look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6C3j_N3FTi39QS3jy8EdeR7cBx8G9xBKE3ygNzzwNugimUxHIL-6YkjlI8-hMCW_sKUU7HauQvZrJiiMy5qUdOTPdvrLy9e8UBWaAVA7YL8NVOOE4txkGtEaA1jLI7fUo_nwGTZJx-IHS4cuWV3BF7efL07RhGblc1LLa_eQKOW-U8PHSHb7bATa42PKL4Kf14ReRc8-xh1MELCqlgNOGSljZdZffOA_3UxQaNxM">
+                </button>
+              </div>
+
+              <!-- Main image -->
+              <div class="gallery__main" id="zoomContainer" onmousemove="handleZoom(event)" onmouseleave="resetZoom()">
+                <img id="mainImage" alt="Tailored Silk Lapel Blazer in Sand Beige" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2HBBN5SqJ6mgTE3tLF7FhvDqweDxblpmUPIUGrlSjaj9xuEYvQBtIWpyaAPlAurK07QXizS77g0mbWg5djsBskHmulp7jLJ1ijV8yzdYpAr0lz-bog7K5ES7RpwubvpA-wEgz2DsOEB2gYWV1ghm3gnhhw3-8YpTJ_REjU6bHV6_Vvq70LcV4NxcNPlGeaNTSVO55B4GYvWHbunzVi8RWbTDv2qUD85Eu16ToDgY">
+                <div class="gallery__badge">Atelier Artisanal Piece</div>
+                <div class="gallery__zoom-hint"><span class="icon">zoom_in</span></div>
+              </div>
+            </div>
+
+            <!-- Detail grid 2x2 -->
+            <div class="gallery__detail">
+              <div class="gallery__detail-head">
+                <span class="gallery__detail-eyebrow">Craftsmanship in Detail</span>
+                <span class="gallery__detail-series">Archival Series 01</span>
+              </div>
+              <div class="gallery__detail-grid">
+                <div class="detail-tile">
+                  <img alt="Mulberry silk texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtbW0PfdN8uUwExNoM11ykVA3BQXNiddeDJN1MdtvfEXe0CtZWEqnfdgiijwBv0KB-N4VmserWEUdfLvVDJ0DZSbmi6PnM_5qyYY5DVGP9Pg5-9Ewyb-40VwHMO52eaSRBeh8SfaOpUU7xz6kgmGmHqg59lmAYUQRu7o-rcrwPfOY2QITmr4zW5KXrL3Q6Ftz3kLk82hWb2dUVha1aSSi-QDuD1u2rpzthPME7cyE">
+                  <div class="detail-tile__caption"><span>Mulberry Silk &amp; Linen Texture</span></div>
+                </div>
+                <div class="detail-tile">
+                  <img alt="Horn buttons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0yUs2l39cXXP8JOApt5nB7zP7EzSty1UWEE8-GNtDjS7ZACz37i1Sal3q7wMnNfkD3719vt6yntR1SvDLqlczb3C94D7aOsWTR6BWRpD8AnkEoNSsk25pTBVVFzvIv7ljUmflDHZyNqxTmS_-WUqayFtS7uUcmER5SfYjbfw9RKlNMkkp76s2xrWZiFCRpfpNlJd2rSmE_w_UjT3isgWjVAAi6eNKC07k83oQN3g">
+                  <div class="detail-tile__caption"><span>Genuine Horn Buttons</span></div>
+                </div>
+                <div class="detail-tile">
+                  <img alt="Floating canvas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByUemA0YNvabEwL7xkJLTmhsET6IArtj9UOQxam-uli4OY-zRY76qXVKnawr8weFhlVayDAqmpdYJD57pDSIsRKnCekVAPcEWZCH4Jp8lRooZ_6AfM1CcNA6ItVdkqua0iVTYjmTL_N-iwWu1a5Z-w0pg18tN5nqcMhF2QYZJ1rb7vJo7ObIHoZiqcvN6Kr9RZYzuGnFwxyuUOK0RZIf7xXn2VTPi4IP4-MR0AjtE">
+                  <div class="detail-tile__caption"><span>Full Floating Canvas</span></div>
+                </div>
+                <div class="detail-tile">
+                  <img alt="Movement" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDnYJvOPk86FzbONAhDQTSszi-G2_o8aEQXBz7KcPSrl9t8VB7BdWb_rt8n6ExOzGkkZfp6n3zFzhfekyd-1gWppCVbS6bkCDEZghKg4MVLZYGZMAT-Y3bhXrvJK_OOM52o-cGHz678tnYzNVJjKrokck2-S-Lr_FCVs10QCTC2Q4-ETs6LfvSx5_xm1S30ajqzYEUl5pjlYuTzjOHGWUxv16sGaRjBI22J6NfJvc">
+                  <div class="detail-tile__caption"><span>Unconstrained Movement</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ============ INFO PANEL ============ -->
+          <div class="pdp__info">
+
+            <!-- Head -->
+            <div class="pdp-info__head">
+              <div class="pdp-info__meta">
+                <span class="pdp-info__collection">Collection 2026 • Ready to Wear</span>
+                <span class="pdp-info__tag">Artisan Cut</span>
+              </div>
+              <h1 class="pdp-info__title">Tailored Silk Lapel Blazer</h1>
+              <div class="pdp-info__rating">
+                <div class="rating-stars">
+                  <span class="icon">star</span>
+                  <span class="icon">star</span>
+                  <span class="icon">star</span>
+                  <span class="icon">star</span>
+                  <span class="icon">star</span>
+                </div>
+                <span class="rating-value">4.9 / 5.0</span>
+                <span class="rating-sep">•</span>
+                <a class="rating-link" href="#reviews-section">48 Ulasan Pelanggan</a>
+              </div>
+            </div>
+
+            <!-- Price block -->
+            <div class="price-block">
+              <div class="price-block__row">
+                <span class="price-block__current">Rp 899.000</span>
+                <span class="price-block__old">Rp 1.150.000</span>
+                <span class="price-block__discount">Save 22%</span>
+              </div>
+              <div class="price-block__installment">
+                <span class="icon">payments</span>
+                <span>Cicilan 0% 3x <strong>Rp 299.667</strong> / bln dengan GoPayLater &amp; Kredivo</span>
+              </div>
+            </div>
+
+            <!-- Color selector -->
+            <div class="variant-block">
+              <div class="variant-block__head">
+                <span class="variant-block__label">Color Palette: <span id="colorNameLabel">Warm Sand / Linen Beige</span></span>
+                <span class="variant-block__note">Pure Dye Natural</span>
+              </div>
+              <div class="color-swatches">
+                <button class="color-swatch-btn is-active" type="button" onclick="selectColor('Warm Sand / Linen Beige', this)">
+                  <span class="color-swatch-btn__dot" style="background-color:#ded6c9;"></span>
+                </button>
+                <button class="color-swatch-btn" type="button" onclick="selectColor('Charcoal Noir', this)">
+                  <span class="color-swatch-btn__dot" style="background-color:#202022;"></span>
+                </button>
+                <button class="color-swatch-btn" type="button" onclick="selectColor('Raw Silk Cream', this)">
+                  <span class="color-swatch-btn__dot" style="background-color:#f3ede1;"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Size selector -->
+            <div class="variant-block">
+              <div class="variant-block__head">
+                <span class="variant-block__label">Select Size</span>
+                <button class="size-help-link" type="button" onclick="openSizeModal()">
+                  <span class="icon">straighten</span>
+                  <span>Size &amp; Fit Guide</span>
+                </button>
+              </div>
+              <div class="size-grid" id="sizeSelectorGroup">
+                <button class="size-btn" type="button" onclick="selectSize('XS', this)">XS</button>
+                <button class="size-btn is-active" type="button" onclick="selectSize('S', this)">S</button>
+                <button class="size-btn" type="button" onclick="selectSize('M', this)">M</button>
+                <button class="size-btn" type="button" onclick="selectSize('L', this)">L</button>
+                <button class="size-btn" type="button" onclick="selectSize('XL', this)">XL</button>
+              </div>
+              <p class="size-note">
+                <span class="icon">info</span>
+                <span>Model is 176cm wearing size S (Tailored relaxed silhouette).</span>
+              </p>
+            </div>
+
+            <!-- Purchase block -->
+            <div class="purchase-block">
+              <div class="purchase-block__row">
+                <div class="qty-stepper">
+                  <button class="qty-stepper__btn" type="button" onclick="updateQty(-1)">−</button>
+                  <input class="qty-stepper__input" id="qtyInput" type="text" value="1" readonly>
+                  <button class="qty-stepper__btn" type="button" onclick="updateQty(1)">+</button>
+                </div>
+                <button class="add-bag-btn" type="button" onclick="addToBagFeedback(this)">
+                  <span class="icon">shopping_bag</span>
+                  <span id="addToBagText">Add to Shopping Bag — Rp 899.000</span>
+                </button>
+              </div>
+              <button class="wishlist-btn-lg" type="button" onclick="toggleWishlist(this)">
+                <span class="icon" id="wishlistIcon">favorite_border</span>
+                <span id="wishlistText">Save to Atelier Wishlist</span>
+              </button>
+            </div>
+
+            <!-- Highlights -->
+            <div class="highlights-box">
+              <div class="highlights-box__item">
+                <span class="icon">verified</span>
+                <span>100% Organic Mulberry Silk Lapel &amp; Pure European Flax Linen</span>
+              </div>
+              <div class="highlights-box__item">
+                <span class="icon">handyman</span>
+                <span>Hand-finished in our Bandung Atelier by master patternmakers</span>
+              </div>
+              <div class="highlights-box__item">
+                <span class="icon">local_shipping</span>
+                <span>Complimentary Express Shipping Across Indonesia</span>
+              </div>
+            </div>
+
+            <!-- Accordions -->
+            <div class="accordion-list">
+              <div class="accordion">
+                <button class="accordion__trigger" type="button" onclick="toggleAccordion(this)">
+                  <span>Product Details &amp; Silhouette</span>
+                  <span class="icon">expand_more</span>
+                </button>
+                <div class="accordion__content">
+                  <p>Designed with single-breasted horn button closure, structured light shoulder pads, satin bound seams, and double back vents for fluid movement.</p>
+                  <ul>
+                    <li>Relaxed modern tailoring with gentle waist suppression</li>
+                    <li>Fully lined in breathable cupro rayon</li>
+                    <li>Two functional flap pockets and one internal chest pocket</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <button class="accordion__trigger" type="button" onclick="toggleAccordion(this)">
+                  <span>Materiality &amp; Sustainability</span>
+                  <span class="icon">expand_more</span>
+                </button>
+                <div class="accordion__content">
+                  <p>Consciously spun and sustainably sourced. Our mulberry silk is Oeko-Tex Standard 100 certified, untreated by synthetic brighteners.</p>
+                  <p>Zero plastic inner canvassing. Buttons are biodegradable natural horn sourced ethically as byproduct.</p>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <button class="accordion__trigger" type="button" onclick="toggleAccordion(this)">
+                  <span>Complimentary Shipping &amp; 14-Day Exchanges</span>
+                  <span class="icon">expand_more</span>
+                </button>
+                <div class="accordion__content">
+                  <p>All LUMÉ garments are sent in recycled cotton garment covers with express couriers (1-2 days Jabodetabek, 2-4 days national).</p>
+                  <p>Enjoy complimentary 14-day hassle-free doorstep sizing exchange.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ COMPLETE THE LOOK ============ -->
+      <section class="complete-look">
+        <div class="complete-look__inner">
+          <div class="complete-look__head">
+            <div>
+              <span class="team__eyebrow">Curated Ensemble</span>
+              <h2 class="complete-look__title">Complete The Silhouette</h2>
+            </div>
+            <p class="complete-look__desc">Harmoniously styled by our senior fashion director. Pair these pieces for effortless boardroom poise and gallery evening presence.</p>
+          </div>
+
+          <div class="outfit-grid">
+
+            <div class="outfit-card">
+              <div class="outfit-card__media">
+                <img alt="Pleated Fluid Wool Trousers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB55aMEXc6GF_KZq5_aZfDdTWV32-o1tGAUJQWa0g6J99xRAqgVqvmLlFU1bijLeWSDxJqkNzQrMOXPByXXSDxcYkLowp2x8kSOK6Lt2NBkeUtxiaz8KlMBgWClJgPov8N5OZ3mzN1m8WJU0XY-C3CwzD50jvWEkSg_qXasj6bzsCsn1QGUNPq_N0svyp6H5pyJrkeDBc-9VJm65uSL5_vyZuC4HsWigCJ273VPNac">
+                <span class="outfit-card__tag">Bottom</span>
+              </div>
+              <div class="outfit-card__body">
+                <div>
+                  <span class="outfit-card__eyebrow">Trousers</span>
+                  <h3 class="outfit-card__title">Pleated Fluid Wool Trousers</h3>
+                  <p class="outfit-card__desc">High-rise cut with double front pleats and fluid leg taper.</p>
+                </div>
+                <div class="outfit-card__actions">
+                  <span class="outfit-card__price">Rp 649.000</span>
+                  <button class="outfit-card__add" type="button">Quick Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="outfit-card">
+              <div class="outfit-card__media">
+                <img alt="Sculptural Leather Shoulder Bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8HNeK2zy4ZC_kIgtHmkAxFjdncaFBNoOYPSB3z65mVq08LVqlOSf6tv5CgMByMYzTWKLNYOrnYIfIf7SMOtD96e80EApt2cgmo8Usl1ZpV5B9HOdXR_mVN7Z5HMQrG6dzR-ppmPqLXTiLr7CVv66ruRTS1FbTa3uDOzs_13x6CUVYzSAWC7h52yyNbPf4CLOdEW67SdjyoOSK3H5nPpvhpn1LoBm74JE6PrfvP_k">
+                <span class="outfit-card__tag">Accessory</span>
+              </div>
+              <div class="outfit-card__body">
+                <div>
+                  <span class="outfit-card__eyebrow">Leatherware</span>
+                  <h3 class="outfit-card__title">Sculptural Leather Shoulder Bag</h3>
+                  <p class="outfit-card__desc">Hand-molded Italian calfskin with brushed gold hardware.</p>
+                </div>
+                <div class="outfit-card__actions">
+                  <span class="outfit-card__price">Rp 1.250.000</span>
+                  <button class="outfit-card__add" type="button">Quick Add</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="outfit-card">
+              <div class="outfit-card__media">
+                <img alt="Bias-Cut Silk Camisole" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyBU_O1V6m1SLiBsjuHQUGfAY-_mUfgWu3bZDRFi6i8QxvYx25fQjOuemm8KfWq6YgtUXp1yd79BIyDOAA0hzfKJ-KR_ZUgYej-_OmhlHmnlTK4raVv1UcwRKFGJ8yb0HdkaduFvUe_imHEo_HiLw8usPo5ILzDGV1fQqYMaVzTcKrjOFIWjohae54z4bbDWDYxdSsfoFpbKh1j7TyWTNSDvFlgB9YmL1M7d1nhnA">
+                <span class="outfit-card__tag">Base Layer</span>
+              </div>
+              <div class="outfit-card__body">
+                <div>
+                  <span class="outfit-card__eyebrow">Innerwear</span>
+                  <h3 class="outfit-card__title">Bias-Cut Silk Camisole</h3>
+                  <p class="outfit-card__desc">100% Habotai silk with delicate French seams and adjustable straps.</p>
+                </div>
+                <div class="outfit-card__actions">
+                  <span class="outfit-card__price">Rp 420.000</span>
+                  <button class="outfit-card__add" type="button">Quick Add</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bundle CTA -->
+          <div class="bundle-cta">
+            <div class="bundle-cta__body">
+              <div class="bundle-cta__eyebrow">
+                <span class="icon">auto_fix_high</span>
+                <span>Atelier Curated Set Bundle</span>
+              </div>
+              <h3 class="bundle-cta__title">Acquire the Full 4-Piece Ensemble</h3>
+              <p class="bundle-cta__desc">Includes Blazer, Wool Trousers, Camisole, and Sculptural Bag. Automatic 15% ensemble credit applied.</p>
+            </div>
+            <div class="bundle-cta__actions">
+              <div class="bundle-cta__price-wrap">
+                <span class="bundle-cta__price-old">Rp 3.218.000</span>
+                <span class="bundle-cta__price">Rp 2.735.300</span>
+              </div>
+              <button class="bundle-cta__btn" type="button">Buy The Complete Look</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CRAFT + REVIEWS ============ -->
+      <section class="craft-reviews" id="reviews-section">
+        <div class="craft-reviews__grid">
+
+          <!-- Artisan Note -->
+          <div class="artisan-note">
+            <span class="artisan-note__eyebrow">Atelier Journal • Note from the Patternmaker</span>
+            <blockquote class="artisan-note__quote">
+              "Our vision for the Silk Lapel Blazer was to remove unnecessary stiffness while honoring traditional Savile Row internal architecture. The drape follows your breath."
+            </blockquote>
+            <div class="artisan-note__author">
+              <div class="artisan-note__avatar">
+                <img alt="Dewi Suryawinata" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWErxPeMTBvDSehafe7m68gAXd-i8I4VVtUAVrjA-9AIZ9M4Jx6ak-LEEm6R79yNyeLkKrpddFcBk1WGW8qT7zItB1yG1Q1N26ckmtSra5jwCLcqE7jMjvXxZqkWuNVKXhkRTpxIBAHrK48v_jiJz4bmlIhZvv7Fr5xtNu2Gs1L3uy06rz_E5VYI8xrVNnIM9DohhIcG9w2ytFIMjkvQPQe4KMow_ca1z5Gf5ipkc">
+              </div>
+              <div>
+                <h4 class="artisan-note__name">Dewi Suryawinata</h4>
+                <p class="artisan-note__role">Chief Patternmaker &amp; Co-Founder, LUMÉ Atelier</p>
+              </div>
+            </div>
+            <div class="sustainability-bars">
+              <div>
+                <div class="sustainability-bar__head">
+                  <span>Biodegradable Fibers</span>
+                  <span>94%</span>
+                </div>
+                <div class="sustainability-bar__track">
+                  <div class="sustainability-bar__fill" style="width: 94%;"></div>
+                </div>
+              </div>
+              <div>
+                <div class="sustainability-bar__head">
+                  <span>Low-Impact Water Extraction</span>
+                  <span>100%</span>
+                </div>
+                <div class="sustainability-bar__track">
+                  <div class="sustainability-bar__fill" style="width: 100%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reviews -->
+          <div class="reviews-block">
+            <div class="reviews-block__head">
+              <div>
+                <h3 class="reviews-block__title">Customer Reflections</h3>
+                <p class="reviews-block__desc">48 verified reviews from our international and Indonesian patrons</p>
+              </div>
+              <button class="reviews-block__write" type="button">Write a Reflection</button>
+            </div>
+
+            <div class="review-card">
+              <div class="review-card__head">
+                <div class="review-card__who">
+                  <span class="review-card__name">Clarissa V.</span>
+                  <span class="review-card__badge">Verified Atelier Buyer</span>
+                </div>
+                <span class="review-card__when">Jakarta • 3 days ago</span>
+              </div>
+              <div class="review-card__stars">
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+              </div>
+              <p class="review-card__text">"The lapel contrast is subtle yet breathtaking in real life. It doesn't scream luxury; it hums it. I wore this to an art biennale opening and received countless inquiries about the cut."</p>
+            </div>
+
+            <div class="review-card">
+              <div class="review-card__head">
+                <div class="review-card__who">
+                  <span class="review-card__name">Nadia Santoso</span>
+                  <span class="review-card__badge">Verified Atelier Buyer</span>
+                </div>
+                <span class="review-card__when">Surabaya • 2 weeks ago</span>
+              </div>
+              <div class="review-card__stars">
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+                <span class="icon">star</span>
+              </div>
+              <p class="review-card__text">"Packaging felt like unwrapping an archival gift. The weight of the linen is perfect for Southeast Asian climate—airy yet structured. Truly worth every rupiah."</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ RELATED PRODUCTS ============ -->
+      <section class="related">
+        <div class="related__inner">
+          <div class="related__head">
+            <div>
+              <span class="team__eyebrow">Related Compositions</span>
+              <h2 class="related__title">You May Also Admire</h2>
+            </div>
+            <div class="related__nav">
+              <button class="related__nav-btn" type="button" aria-label="Previous items"><span class="icon">arrow_back</span></button>
+              <button class="related__nav-btn" type="button" aria-label="Next items"><span class="icon">arrow_forward</span></button>
+            </div>
+          </div>
+
+          <div class="related__grid">
+
+            <div class="related-card">
+              <div class="related-card__media">
+                <img alt="Minimalist Wrap Trench Coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZrm107eC5S5RID7MiPxuZWwmm5qqgqf8yIiwGEF3LzvCnr5guugvvFHcve8qlh3OLdVDdaju6ADH7RQOj2wjDRIPVW-US9EuRD3IIjAfu4fYSKT_lrqbBzSAFJjsBoa4OM108kL8eFtj_yrUZjExmxXsYFecP1xkId4W7JkFqLcC4wONRupnESOeIWktvioqvCyGQKX4qvfQWOTBe-s2uZduFoKbsOJFyBtimjmI">
+                <span class="related-card__tag">New Arrival</span>
+              </div>
+              <div class="related-card__body">
+                <span class="related-card__eyebrow">Trench Outerwear</span>
+                <h3 class="related-card__title">Minimalist Wrap Trench Coat</h3>
+                <p class="related-card__price">Rp 1.120.000</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-card__media">
+                <img alt="Double-Breasted Linen Gilet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK9fpQzrzzVOJaMAgjeLkJqLtOaT6m8JwC-yZEr7TDP2aow3exHxCm_whPYHdyshw-OLalqF5igTMCVqDtlDWJlb3QlsBfWL2b5irKwoKofaywFSyKemMS_6UfY3eFZfYEJIJORey0ywewjA40TVtExUTYU5VPobKsMN_XsWX74mUGPrDKbyyjXO6lv_BWWzZQjVco1YXsZ0kwOYMR87pzUXd6D5Tf31-yY2vz9yU">
+              </div>
+              <div class="related-card__body">
+                <span class="related-card__eyebrow">Tailoring</span>
+                <h3 class="related-card__title">Double-Breasted Linen Gilet</h3>
+                <p class="related-card__price">Rp 580.000</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-card__media">
+                <img alt="Asymmetric Draped Silk Skirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5F9H78qCvW8sO6E7vVxHdIVXOB7ESkSkC4w5aR4oN9o9sRqXcumVJA9VL0Zr03hKEtw9kLjq6UsZg1YUAlLHCHt1j-45BXTuFGjvIzsvxY6ZOpe50WimjravQkG1fIFO6mopnTcnnpzqpMiu75GF4MCEurPO6ICkoqU1z0vHA7OG87opcTu15nNt-e7wJpzv5tSoXh1tF0O2lBnn_UvVZm1pHZytwqBEoOQ27-kc">
+              </div>
+              <div class="related-card__body">
+                <span class="related-card__eyebrow">Separates</span>
+                <h3 class="related-card__title">Asymmetric Draped Silk Skirt</h3>
+                <p class="related-card__price">Rp 730.000</p>
+              </div>
+            </div>
+
+            <div class="related-card">
+              <div class="related-card__media">
+                <img alt="Oversized Poplin Studio Shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQr9ZDmNp-jZIQeCZJu2ft29yTRtN5Z0hUbMY4Dy2KYIOJeMS3ysZNzrzGalnlUUt7oFMobu1f5ahXemje2u-aBZSBX4P_dEJ_Kl688WC6O30ORc9O66TREAI5hY5wigJwQTb1_ykZNpPSYDUERYrFrdG2BvnKa8I35wLo_R4aqi2iOv6l5gu9AZmZC1oIY2se6a-YXiHl9ppzZ6ljCoM2UBNunIKa2LM9mc2az04">
+              </div>
+              <div class="related-card__body">
+                <span class="related-card__eyebrow">Shirts</span>
+                <h3 class="related-card__title">Oversized Poplin Studio Shirt</h3>
+                <p class="related-card__price">Rp 490.000</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ SIZE GUIDE MODAL ============ -->
+  <div class="modal" id="sizeGuideModal">
+    <div class="modal__content">
+      <div class="modal__head">
+        <div>
+          <span class="modal__eyebrow">Atelier Specification</span>
+          <h3 class="modal__title">Garment Measurements (cm)</h3>
+        </div>
+        <button class="modal__close" type="button" onclick="closeSizeModal()">
+          <span class="icon">close</span>
+        </button>
+      </div>
+
+      <div class="size-table-wrap">
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>Shoulder</th>
+              <th>Bust</th>
+              <th>Sleeve</th>
+              <th>Length</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>XS</td>
+              <td>39 cm</td>
+              <td>92 cm</td>
+              <td>58 cm</td>
+              <td>71 cm</td>
+            </tr>
+            <tr class="is-featured">
+              <td>S (Featured)</td>
+              <td>41 cm</td>
+              <td>96 cm</td>
+              <td>59 cm</td>
+              <td>72 cm</td>
+            </tr>
+            <tr>
+              <td>M</td>
+              <td>43 cm</td>
+              <td>100 cm</td>
+              <td>60 cm</td>
+              <td>73 cm</td>
+            </tr>
+            <tr>
+              <td>L</td>
+              <td>45 cm</td>
+              <td>106 cm</td>
+              <td>61 cm</td>
+              <td>74 cm</td>
+            </tr>
+            <tr>
+              <td>XL</td>
+              <td>47 cm</td>
+              <td>112 cm</td>
+              <td>62 cm</td>
+              <td>75 cm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="modal__note">
+        <span class="icon">contact_support</span>
+        <div>
+          <p><strong>Need Bespoke Alteration Guidance?</strong></p>
+          <p>Our concierge stylists are available on WhatsApp (+62 811-LUME-ATELIER) Monday to Sunday for tailored sizing consultations.</p>
+        </div>
+      </div>
+
+      <button class="modal__close-btn" type="button" onclick="closeSizeModal()">Return to Product Details</button>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__col--brand flex flex-col justify-between gap-md">
+          <div>
+            <span class="footer__brand-name">LUMÉ.</span>
+            <p class="footer__desc">An intimate luxury editorial house crafting mindful sartorial investments. Dedicated to understated permanence, deliberate craftsmanship, and unhurried design.</p>
+          </div>
+          <div>
+            <span class="footer__heading">The Atelier Letter</span>
+            <p class="footer__desc" style="color: var(--color-footer-dim);">Curated seasonal releases, private salons, and design notes.</p>
+            <form class="footer__input-group">
+              <input class="footer__input" type="email" placeholder="Enter your email address">
+              <button class="footer__submit" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer__col--explore">
+          <span class="footer__heading">Explore</span>
+          <ul class="footer__list">
+            <li><a data-path="home" href="#">Home</a></li>
+            <li><a data-path="collection" href="#">Collection</a></li>
+            <li><a data-path="lookbook" href="#">Lookbook</a></li>
+            <li><a data-path="journal" href="#">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer__col--care">
+          <span class="footer__heading">Customer Care</span>
+          <ul class="footer__list">
+            <li><a data-path="shipping" href="#">Shipping &amp; Delivery</a></li>
+            <li><a data-path="returns" href="#">Exchanges &amp; Returns</a></li>
+            <li><a data-path="size-guide" href="#">Size &amp; Fit Guide</a></li>
+            <li><a data-path="order-status" href="#">Order Status &amp; Tracking</a></li>
+          </ul>
+        </div>
+        <div class="footer__col--legal">
+          <span class="footer__heading">Legal &amp; Company</span>
+          <ul class="footer__list">
+            <li><a data-path="privacy-policy" href="#">Privacy Policy</a></li>
+            <li><a data-path="terms" href="#">Terms of Service</a></li>
+            <li><a data-path="sustainability" href="#">Sustainability Commitment</a></li>
+          </ul>
+          <div style="padding-top: var(--space-md);">
+            <span class="footer__heading" style="color: var(--color-footer-dim); margin-bottom: var(--space-xs);">Connect</span>
+            <div class="footer__socials">
+              <a href="#"><span class="icon">public</span></a>
+              <a href="#"><span class="icon">camera</span></a>
+              <a href="#"><span class="icon">mail</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 LUMÉ. All rights reserved. Made with style &amp; passion.</p>
+        <div class="footer__cities">
+          <span>Paris</span><span>Milan</span><span>New York</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Gallery images (real URLs)
+      var galleryImages = [
+        'https://lh3.googleusercontent.com/aida-public/AB6AXuA2HBBN5SqJ6mgTE3tLF7FhvDqweDxblpmUPIUGrlSjaj9xuEYvQBtIWpyaAPlAurK07QXizS77g0mbWg5djsBskHmulp7jLJ1ijV8yzdYpAr0lz-bog7K5ES7RpwubvpA-wEgz2DsOEB2gYWV1ghm3gnhhw3-8YpTJ_REjU6bHV6_Vvq70LcV4NxcNPlGeaNTSVO55B4GYvWHbunzVi8RWbTDv2qUD85Eu16ToDgY',
+        'https://lh3.googleusercontent.com/aida-public/AB6AXuABbtM9Vhn9W-HTMpK-SeaQZCooPCpwuqFLjfW8bu8O2Crfxxm_-dd03luam_h4OMipxUqVRkilBim25w9QpXx0hkCPAzTRZshFW12DyhIeriRBQOnLqL5Y93VSOjtfDmCm04hMDS5nHJzOCmGxP05NMFX_QGHXsTBx_GVzMZaCJOiNFfUGMHjg2xDBX4ivnez3XXfwJ5X6gNh3zWiaCWJ4zaA4KRSRVN9niAG2wSA',
+        'https://lh3.googleusercontent.com/aida-public/AB6AXuCVM66v9kXRuApxJO-NfvGju20-yCGUWMDR1TmU14-fstVP_FFty8bcRAf8DPgW1RU8wSB5UH5yna-LnmE0A1KSCNGbdNABx7uz_bszNcOJBh_E7CuIBJPh1U-iotf2lug7pcVWNylcQWbJ01ziqwqaGhDdrYxxxUg4_PKOVgJg2mMzJPW8NEcQNGDNj55yzZhveHiQZscuYP5ajEhqyQJhAYQptznbpuXNmqmLCvc',
+        'https://lh3.googleusercontent.com/aida-public/AB6AXuD6C3j_N3FTi39QS3jy8EdeR7cBx8G9xBKE3ygNzzwNugimUxHIL-6YkjlI8-hMCW_sKUU7HauQvZrJiiMy5qUdOTPdvrLy9e8UBWaAVA7YL8NVOOE4txkGtEaA1jLI7fUo_nwGTZJx-IHS4cuWV3BF7efL07RhGblc1LLa_eQKOW-U8PHSHb7bATa42PKL4Kf14ReRc8-xh1MELCqlgNOGSljZdZffOA_3UxQaNxM'
+      ];
+
+      window.switchMainImage = function (index, btnElement) {
+        var mainImg = document.getElementById('mainImage');
+        if (!mainImg) return;
+
+        document.querySelectorAll('.gallery__thumb').forEach(function (btn) {
+          btn.classList.remove('is-active');
+        });
+        btnElement.classList.add('is-active');
+
+        mainImg.style.opacity = '0.5';
+        setTimeout(function () {
+          mainImg.src = galleryImages[index];
+          mainImg.style.opacity = '1';
+        }, 150);
+      };
+
+      // Zoom
+      window.handleZoom = function (e) {
+        var container = document.getElementById('zoomContainer');
+        var image = document.getElementById('mainImage');
+        if (!container || !image) return;
+        var rect = container.getBoundingClientRect();
+        var x = ((e.clientX - rect.left) / rect.width) * 100;
+        var y = ((e.clientY - rect.top) / rect.height) * 100;
+        image.style.transformOrigin = x + '% ' + y + '%';
+        image.style.transform = 'scale(1.5)';
+      };
+
+      window.resetZoom = function () {
+        var image = document.getElementById('mainImage');
+        if (image) {
+          image.style.transformOrigin = 'center center';
+          image.style.transform = 'scale(1)';
+        }
+      };
+
+      // Color
+      window.selectColor = function (colorName, btn) {
+        var label = document.getElementById('colorNameLabel');
+        if (label) label.textContent = colorName;
+        document.querySelectorAll('.color-swatch-btn').forEach(function (s) { s.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+      };
+
+      // Size
+      window.selectSize = function (size, btn) {
+        document.querySelectorAll('.size-btn').forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+      };
+
+      // Qty
+      window.updateQty = function (delta) {
+        var input = document.getElementById('qtyInput');
+        if (!input) return;
+        var val = parseInt(input.value, 10) || 1;
+        val += delta;
+        if (val < 1) val = 1;
+        if (val > 10) val = 10;
+        input.value = val;
+        var basePrice = 899000;
+        var total = (basePrice * val).toLocaleString('id-ID');
+        var addBtn = document.getElementById('addToBagText');
+        if (addBtn) addBtn.textContent = 'Add to Shopping Bag — Rp ' + total;
+      };
+
+      // Add to bag
+      window.addToBagFeedback = function (button) {
+        var label = document.getElementById('addToBagText');
+        var originalText = label.textContent;
+        label.textContent = 'Added to Your Bag ✓';
+        button.classList.add('is-added');
+        setTimeout(function () {
+          label.textContent = originalText;
+          button.classList.remove('is-added');
+        }, 2000);
+      };
+
+      // Wishlist
+      window.toggleWishlist = function (btn) {
+        var icon = document.getElementById('wishlistIcon');
+        var text = document.getElementById('wishlistText');
+        if (!icon || !text) return;
+        if (icon.textContent.trim() === 'favorite_border') {
+          icon.textContent = 'favorite';
+          icon.style.fontVariationSettings = "'FILL' 1";
+          text.textContent = 'Saved to Atelier Wishlist';
+        } else {
+          icon.textContent = 'favorite_border';
+          icon.style.fontVariationSettings = "'FILL' 0";
+          text.textContent = 'Save to Atelier Wishlist';
+        }
+      };
+
+      // Accordion
+      window.toggleAccordion = function (btn) {
+        var item = btn.closest('.accordion');
+        if (!item) return;
+        item.classList.toggle('is-open');
+      };
+
+      // Size modal
+      window.openSizeModal = function () {
+        var modal = document.getElementById('sizeGuideModal');
+        if (modal) {
+          modal.classList.add('is-open');
+          document.body.classList.add('modal-open');
+        }
+      };
+      window.closeSizeModal = function () {
+        var modal = document.getElementById('sizeGuideModal');
+        if (modal) {
+          modal.classList.remove('is-open');
+          document.body.classList.remove('modal-open');
+        }
+      };
+
+      // Close modal on backdrop click
+      var modal = document.getElementById('sizeGuideModal');
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) window.closeSizeModal();
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

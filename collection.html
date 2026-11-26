@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="web_standard" name="shell-type">
+  <title>LUMÉ — Collection</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" data-path="home" href="#">
+        <img alt="LUMÉ Logo" src="https://lh3.googleusercontent.com/aida/ALJJyrDWuvQiVk7eEchjZUnj67QpHELe2F0hZZY6_-f3OTbZs0NAp0t5eo8ZCeBiVt3IE_bJHsJPG7GPBaTswTA2xtRFRi87MOUcCVwb6Q2jQGeF1G9zkmLIwBsKxe6757FyVL2pG7JBRKFh6OJvrH6o3Tqpfqi627PgF3ZysZ2vp2-ZJEOI4iYy5j9XzMxgO2rQr-oFfK_0fDohc7QzPvZJ4eFsoYLeDOPEm9URRsW6434">
+        <span class="brand__name">LUMÉ.</span>
+      </a>
+      <nav class="nav">
+        <a class="nav__link" data-path="home" href="/">Home</a>
+        <a class="nav__link" data-path="collection" href="/collection.html">Collection</a>
+        <a class="nav__link" data-path="product-detail" href="/product-detail.html">Product Detail</a>
+        <a class="nav__link" data-path="about" href="/about.html">About</a>
+        <a class="nav__link" data-path="contact" href="/contact.html">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Search"><span class="icon">search</span></button>
+        <button class="icon-btn" type="button" aria-label="Wishlist"><span class="icon">favorite</span></button>
+        <button class="icon-btn" type="button" aria-label="Shopping Bag">
+          <span class="icon">shopping_bag</span>
+          <span class="badge-count">2</span>
+        </button>
+        <img alt="Profile" class="avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1rXtaf2pdm7uitG0J1LmJMPRaZEvmwPsFsKGLTiRNKaLch1GpUoZQZsYHVeeflSCPC6Yrv_FG_sJjqpGgsxR2FKxlGg1zxwQNep8u7-e7To44kG_Uv0je9fjCs9Dkn8fFi5H0M203rSEDvGDCw7ECqJHBQfeohixasgykq2IDu83sTnBQASY9N0YeKawTqSzgFczipg_BP_jRrTcNPmjYVDmZraVxOMKgxU-etgQ">
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="flex flex-col">
+
+      <!-- ============ 1. BANNER ============ -->
+      <section class="collection-banner">
+        <div class="collection-banner__inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="#">Home</a>
+            <span class="breadcrumb__sep">/</span>
+            <a href="#">Collection</a>
+            <span class="breadcrumb__sep">/</span>
+            <span class="breadcrumb__current">All Pieces</span>
+          </nav>
+
+          <div class="collection-banner__row">
+            <div class="collection-banner__text">
+              <span class="collection-banner__eyebrow">Editorial Catalog • Vol. IV</span>
+              <h1 class="collection-banner__title">
+                Autumn / Winter <em>Collection 2026</em>
+              </h1>
+              <p class="collection-banner__desc">Koleksi busana kontemporer dengan siluet tegas, material sutra murni, wol kasmir, dan linen organik dirancang untuk keabadian gaya.</p>
+            </div>
+            <div class="collection-banner__meta">
+              <span class="collection-banner__pill">
+                <span class="collection-banner__pill-dot"></span>
+                ATELIER SERI 04
+              </span>
+              <span class="collection-banner__dot">•</span>
+              <span>LIMITED RUN</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 2. STICKY FILTER BAR ============ -->
+      <div class="filter-bar">
+        <div class="filter-bar__inner">
+          <div class="filter-bar__row">
+            <div class="filter-tabs">
+              <button class="filter-tab is-active" type="button">All Pieces</button>
+              <button class="filter-tab" type="button">Outerwear</button>
+              <button class="filter-tab" type="button">Dresses</button>
+              <button class="filter-tab" type="button">Tailored Suiting</button>
+              <button class="filter-tab" type="button">Knitwear</button>
+              <button class="filter-tab" type="button">Leather &amp; Accessories</button>
+            </div>
+
+            <div class="filter-bar__controls">
+              <span class="filter-count">Showing <strong>24</strong> pieces</span>
+
+              <div class="sort-select">
+                <select aria-label="Sort products">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="newest">Sort: Newest First</option>
+                </select>
+                <span class="icon">expand_more</span>
+              </div>
+
+              <div class="view-toggle">
+                <button class="is-active" type="button" aria-label="3 Column Grid View">
+                  <span class="icon">view_column</span>
+                </button>
+                <button type="button" aria-label="4 Column Grid View">
+                  <span class="icon">grid_view</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ 3. FILTER SUMMARY ============ -->
+      <div class="filter-summary">
+        <div class="filter-summary__left">
+          <span class="filter-summary__label">Active Filters:</span>
+          <span class="chip">
+            Season: AW26
+            <button class="chip__close" type="button" aria-label="Remove filter">×</button>
+          </span>
+          <span class="chip">
+            Ready-to-Wear
+            <button class="chip__close" type="button" aria-label="Remove filter">×</button>
+          </span>
+          <button class="filter-summary__clear" type="button">Clear All</button>
+        </div>
+        <div class="filter-summary__right">
+          Ethically Sourced Materials • Complimentary Global Courier
+        </div>
+      </div>
+
+      <!-- ============ 4. CATALOG GRID ============ -->
+      <section class="section catalog">
+        <div class="container">
+          <div class="catalog__grid" id="product-grid">
+
+            <!-- Card 1 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Silk Lapel Blazer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBooNFxals_jhMW_AX7GXfG1HF6HS79ntQEofX3SmWewpXciJWN49eHnbO7IvL79olWV1OVsNtSV6IYUVKO-fnnhB_ZV8hb-hYZo7Q8K41eUh83nIhT4_iXpSYR8BUjSkohtunjADoSuQ7LaKQ7wzSlVY7kEhHsCKsyJJM4CsLwqM-7ibr2rl42maP_oivorMg06cnw6U2lycumFJxNnZY1Xb98IDYj2DxUY2G47c">
+                <div class="product__badges"><span class="product__badge">NEW</span></div>
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Quick Add • Select Size</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Silk Lapel Blazer</h3>
+                  <span class="product__price">Rp 899.000</span>
+                </div>
+                <p class="product__desc">Mulberry Silk &amp; Virgin Wool Blend</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#1c1b1b;" title="Noir"></span>
+                  <span class="product__swatch" style="background-color:#dfd9d1;" title="Oatmeal"></span>
+                  <span class="product__swatch" style="background-color:#7b5734;" title="Cognac"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Minimalist Linen Maxi Dress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8Z4v_UNeb9xVVr5AcGpZRuov0dkUaewRVnQMWFe-fweLuSPzeOtgDt65trzP1I_iViEgkHUT2h57nHQdS6bKZEdIvNBM-j4avq7XkZA-X8KEj3AG_ti2gxwoAGt607p0o2cyxxvvuhmxqy4DS3TwwUl-4JttrAvEsZHGaxiJKU8A5kstdOVqbeSBxtGunmf4kWqvr-rDAneZucWuPr76Ssz7u_5sB9BCfsufBNMA">
+                <div class="product__badges"><span class="product__badge product__badge--secondary">BEST SELLER</span></div>
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Quick Add • Select Size</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Minimalist Linen Maxi Dress</h3>
+                  <span class="product__price">Rp 749.000</span>
+                </div>
+                <p class="product__desc">100% Normandy Certified Flax</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#ede7df;" title="Oatmeal"></span>
+                  <span class="product__swatch" style="background-color:#1c1b1b;" title="Noir"></span>
+                  <span class="product__swatch" style="background-color:#52594a;" title="Olive"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Handcrafted Calfskin Tote" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6Ed5eah_J9pVLSP3IJyRAsx0nhrp-q1Y0lDF4GPRmIiOU99MshrjxoVju0MJNnVBKZs-JnScefwDucbGD91J9EtE2CNhzHjL-k_LKPDjurGQAd6z7vsFuOwB1CZVMWuc_bAEhCxtl5ubIoMvSjFMOQb89fRHfEGirDDnUYe_mSTfsxNBJdD1Y19BYtGseEopFvQHKB4QqRSvXwbZ9l0028y4MeJM6F613vOxdTrg">
+                <div class="product__badges"><span class="product__badge">ICONIC</span></div>
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Add to Bag</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Handcrafted Calfskin Tote</h3>
+                  <span class="product__price">Rp 1.299.000</span>
+                </div>
+                <p class="product__desc">Vegetable-Tanned Italian Leather</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#7b5734;" title="Cognac"></span>
+                  <span class="product__swatch" style="background-color:#1c1b1b;" title="Noir"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Oversized Cashmere Coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_xlPq3o0bz3yYPLQPzOG0at5rJNDy4WuFvksIoQSA3vKrrKIxGh4rgCarxnRcr1r47ECem5Uuj69cqhkjcJNd2N2ZodcgCp-9AI-LE2b64LIX6UJUKTG63k6VrS70hkm82cHIdavpfIHAfH9fjXU6Ueb6ybHgiDgn2KNz09rSAvICd5CUQo4BAbRNB--AtDj7dlPvwLxmEVx0x6AbIjxgWa1lvyyBHhQdtijF-Kk">
+                <div class="product__badges"><span class="product__badge product__badge--error">LIMITED</span></div>
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Quick Add • Select Size</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Oversized Cashmere Coat</h3>
+                  <span class="product__price">Rp 1.899.000</span>
+                </div>
+                <p class="product__desc">Inner Mongolian Grade-A Cashmere</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#9c6a3b;" title="Cognac"></span>
+                  <span class="product__swatch" style="background-color:#d6cec3;" title="Oatmeal"></span>
+                  <span class="product__swatch" style="background-color:#1c1b1b;" title="Noir"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Pleated Wool Trousers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC19bYMit1OhMbpxbbVYMkbR39HveieqUlwdMdqlOaEOKO4GLeWUDgw09FKNVe9nrmJzAOOWpmDqLo5MxBOSJggnpBZY129aMPrSE-Neb_d_ayG3vNkVr_a4whMqbL5x7QZ4XudsjEa7oQl50LuciUr40Qo2tK1DLIAxGKmIignebeqv-5yCuM_vISURGQwkvp8uzYtFPeVR-pwpq4Su6q2SMHbMs4C5v2BpcLyJP4">
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Quick Add • Select Size</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Pleated Wool Trousers</h3>
+                  <span class="product__price">Rp 649.000</span>
+                </div>
+                <p class="product__desc">High-Waist Tailored Crease Cut</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#5d6355;" title="Olive"></span>
+                  <span class="product__swatch" style="background-color:#1c1b1b;" title="Noir"></span>
+                  <span class="product__swatch" style="background-color:#ded7cb;" title="Oatmeal"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Ribbed Knit Polo Cardigan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZrHsRCVyTx72ZHBv3XMTh8FysWA7InnltKag1MC71uTzaxI_c62hU3qxziFLcdEkTHPRbQ1dhk_zhyZ47XDMpMqfY3zbsazTV4LecmvTPHFIbDtrGaAX6NUPWAKjEp-f4ldakSobF6tJD3GEr3mn75WH4kHf389PY7ocIVJhX9lTEHMTEaqtOu6JsrJFCMqOUzNH-zb4Cp-7Z1PekUwa5EAMzKboBFI9m0zAH26I">
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Quick Add • Select Size</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Ribbed Knit Polo Cardigan</h3>
+                  <span class="product__price">Rp 589.000</span>
+                </div>
+                <p class="product__desc">Ultra-Fine Merino &amp; Silk Thread</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#dfd6c9;" title="Oatmeal"></span>
+                  <span class="product__swatch" style="background-color:#7a5633;" title="Cognac"></span>
+                  <span class="product__swatch" style="background-color:#1c1b1b;" title="Noir"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- ============ EDITORIAL FEATURE ============ -->
+            <div class="editorial-feature">
+              <div class="editorial-feature__grid">
+                <div class="editorial-feature__media">
+                  <img alt="Editorial Look 12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXXzWbOxUQizR99_equLUK8md7elL9MuAFnrMrKlCU8yK56EZ8RB5KIVsuGRjNqRVLn15FcM0B6xYiAtSFAaDtEDMg-eKTt2gAIE8jbRus1JghEXu8Y1O3Du3vtMEp7jYn1fOu8N2-G6czQ3Ns6bT-P6UNFdcklFJA97rkxTPo9j57LmMRtbc0aD8saS_NEo9esLVtb9ReE-q5HC7BfhZLqNBjlqNBzM2k_gMqhp8">
+                  <div class="editorial-feature__tag">Styling Note • Look 12</div>
+                </div>
+                <div class="editorial-feature__body">
+                  <span class="editorial-feature__eyebrow">Editorial Perspective</span>
+                  <h2 class="editorial-feature__title">The Modern Uniform: How to Layer Silk and Cashmere</h2>
+                  <p class="editorial-feature__desc">Keseimbangan antara keanggunan sutra yang meluncur lembut dengan kehangatan kasmir yang berbobot. Temukan seni menciptakan proporsi kontras yang tenang untuk musim dingin tropis maupun perjalanan internasional.</p>
+                  <div class="editorial-feature__actions">
+                    <a class="btn btn-primary" href="#">
+                      Read Lookbook Story
+                      <span class="icon">arrow_forward</span>
+                    </a>
+                    <a class="editorial-feature__link" href="#">Shop The Full Look</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 7 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Sculptural Leather Shoulder Bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5z-EdZ3oGxSMCal2loLQ_AcjHqKJ0vJqLl5XonLfSidIRvZ94QTIP4KMCmzYlAM9UHRGR96jrESJRL6hERgkIL2MnYdDsWO8FnafnYLDTJvAIlxDGT0JbtIoFIGst-EV3-kotGQBy7ZsYBeKAc47dL2_IKYNZvsMxVpz2o1_KIGDCRWKc0pS4ka_Yhg9v88yrNdK7cqoYUPs1DJJiT-k2q_iyOyiMlFUPNlmWpi8">
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Add to Bag</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Sculptural Leather Shoulder Bag</h3>
+                  <span class="product__price">Rp 980.000</span>
+                </div>
+                <p class="product__desc">Molded Ergonomic Form • Noir</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#1c1b1b;" title="Noir"></span>
+                  <span class="product__swatch" style="background-color:#7b5734;" title="Cognac"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 8 -->
+            <article class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Double-Breasted Trench Coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5fUBDxCNCxWmfyIe6hzaVKNp-8LIlS0SFXotZ6HMpwxB9vzFoHSiSjj0f0k3NjiQSOEi9Cxt0oiiE8hchVkofFzq7KGP_lp078FruV5ctPhp5uwaei598hpHop4SmHCJpVxxn19lijW85l0xy4SLcWS5rM7lcoq3gXKxTms3ymq1Oih4Tb1hLYpp6wqiiSU-szC0AtUzsllw-28M5Mxl81IjdZRidW5FVWdXAxj0">
+                <div class="product__badges"><span class="product__badge">NEW</span></div>
+                <button class="product__wishlist" type="button" aria-label="Add to wishlist"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">+ Quick Add • Select Size</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h3 class="product__title">Double-Breasted Trench Coat</h3>
+                  <span class="product__price">Rp 1.490.000</span>
+                </div>
+                <p class="product__desc">Storm Olive Cotton Gabardine</p>
+                <div class="product__swatches">
+                  <span class="product__swatch is-active" style="background-color:#5d6355;" title="Olive"></span>
+                  <span class="product__swatch" style="background-color:#1c1b1b;" title="Noir"></span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__col--brand flex flex-col justify-between gap-md">
+          <div>
+            <span class="footer__brand-name">LUMÉ.</span>
+            <p class="footer__desc">An intimate luxury editorial house crafting mindful sartorial investments. Dedicated to understated permanence, deliberate craftsmanship, and unhurried design.</p>
+          </div>
+          <div>
+            <span class="footer__heading">The Atelier Letter</span>
+            <p class="footer__desc" style="color: var(--color-footer-dim);">Curated seasonal releases, private salons, and design notes.</p>
+            <form class="footer__input-group">
+              <input class="footer__input" type="email" placeholder="Enter your email address">
+              <button class="footer__submit" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer__col--explore">
+          <span class="footer__heading">Explore</span>
+          <ul class="footer__list">
+            <li><a data-path="home" href="#">Home</a></li>
+            <li><a data-path="collection" href="#">Collection</a></li>
+            <li><a data-path="lookbook" href="#">Lookbook</a></li>
+            <li><a data-path="journal" href="#">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer__col--care">
+          <span class="footer__heading">Customer Care</span>
+          <ul class="footer__list">
+            <li><a data-path="shipping" href="#">Shipping &amp; Delivery</a></li>
+            <li><a data-path="returns" href="#">Exchanges &amp; Returns</a></li>
+            <li><a data-path="size-guide" href="#">Size &amp; Fit Guide</a></li>
+            <li><a data-path="order-status" href="#">Order Status &amp; Tracking</a></li>
+          </ul>
+        </div>
+        <div class="footer__col--legal">
+          <span class="footer__heading">Legal &amp; Company</span>
+          <ul class="footer__list">
+            <li><a data-path="privacy-policy" href="#">Privacy Policy</a></li>
+            <li><a data-path="terms" href="#">Terms of Service</a></li>
+            <li><a data-path="sustainability" href="#">Sustainability Commitment</a></li>
+          </ul>
+          <div style="padding-top: var(--space-md);">
+            <span class="footer__heading" style="color: var(--color-footer-dim); margin-bottom: var(--space-xs);">Connect</span>
+            <div class="footer__socials">
+              <a href="#"><span class="icon">public</span></a>
+              <a href="#"><span class="icon">camera</span></a>
+              <a href="#"><span class="icon">mail</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 LUMÉ. All rights reserved. Made with style &amp; passion.</p>
+        <div class="footer__cities">
+          <span>Paris</span><span>Milan</span><span>New York</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Wishlist toggle
+      document.querySelectorAll('.product__wishlist').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var icon = btn.querySelector('.icon');
+          if (!icon) return;
+          var isFilled = (icon.style.fontVariationSettings || '').includes("'FILL' 1");
+          if (isFilled) {
+            icon.style.fontVariationSettings = "'FILL' 0";
+            btn.classList.remove('is-active');
+          } else {
+            icon.style.fontVariationSettings = "'FILL' 1";
+            btn.classList.add('is-active');
+          }
+        });
+      });
+
+      // Filter tabs
+      document.querySelectorAll('.filter-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('.filter-tab').forEach(function (t) { t.classList.remove('is-active'); });
+          tab.classList.add('is-active');
+        });
+      });
+
+      // View toggle
+      document.querySelectorAll('.view-toggle button').forEach(function (btn, idx) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.view-toggle button').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          var grid = document.getElementById('product-grid');
+          if (!grid) return;
+          grid.classList.toggle('catalog__grid--4col', idx === 1);
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="web_standard" name="shell-type">
+  <title>LUMÉ — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" data-path="home" href="#">
+        <img alt="LUMÉ Logo" src="https://lh3.googleusercontent.com/aida/ALJJyrDWuvQiVk7eEchjZUnj67QpHELe2F0hZZY6_-f3OTbZs0NAp0t5eo8ZCeBiVt3IE_bJHsJPG7GPBaTswTA2xtRFRi87MOUcCVwb6Q2jQGeF1G9zkmLIwBsKxe6757FyVL2pG7JBRKFh6OJvrH6o3Tqpfqi627PgF3ZysZ2vp2-ZJEOI4iYy5j9XzMxgO2rQr-oFfK_0fDohc7QzPvZJ4eFsoYLeDOPEm9URRsW6434">
+        <span class="brand__name">LUMÉ.</span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav__link" data-path="home" href="/">Home</a>
+        <a class="nav__link" data-path="collection" href="/collection.html">Collection</a>
+        <a class="nav__link" data-path="product-detail" href="/product-detail.html">Product Detail</a>
+        <a class="nav__link" data-path="about" href="/about.html">About</a>
+        <a class="nav__link" data-path="contact" href="/contact.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Search"><span class="icon">search</span></button>
+        <button class="icon-btn" type="button" aria-label="Wishlist"><span class="icon">favorite</span></button>
+        <button class="icon-btn" type="button" aria-label="Shopping Bag">
+          <span class="icon">shopping_bag</span>
+          <span class="badge-count">2</span>
+        </button>
+        <img alt="Profile" class="avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1rXtaf2pdm7uitG0J1LmJMPRaZEvmwPsFsKGLTiRNKaLch1GpUoZQZsYHVeeflSCPC6Yrv_FG_sJjqpGgsxR2FKxlGg1zxwQNep8u7-e7To44kG_Uv0je9fjCs9Dkn8fFi5H0M203rSEDvGDCw7ECqJHBQfeohixasgykq2IDu83sTnBQASY9N0YeKawTqSzgFczipg_BP_jRrTcNPmjYVDmZraVxOMKgxU-etgQ">
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="flex flex-col">
+
+      <!-- ============ 1. HERO ============ -->
+      <section class="hero">
+        <div class="hero__grid">
+          <div class="hero__text">
+            <div class="label-row">
+              <span class="dash"></span>
+              <span class="text-label-sm text-secondary">New Collection 2026</span>
+            </div>
+            <h1 class="hero__title">
+              Style that speaks <br class="br-desktop">
+              <em>for you.</em>
+            </h1>
+            <p class="hero__desc">
+              Temukan koleksi fashion modern yang dirancang untuk membuat setiap penampilan terasa istimewa. Crafted with unhurried precision for deliberate permanence.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn-primary" data-path="collection" href="#">
+                <span>Shop Collection</span>
+                <span class="icon btn-icon">arrow_forward</span>
+              </a>
+              <a class="btn btn-secondary" data-path="about" href="#">Discover More</a>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <span class="hero__stat-num">100%</span>
+                <span class="hero__stat-label">Linen &amp; Mulberry Silk</span>
+              </div>
+              <div class="hero__divider"></div>
+              <div class="hero__stat">
+                <span class="hero__stat-num">Atelier</span>
+                <span class="hero__stat-label">Small-batch Production</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <div class="hero__image" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAl1-54t3x8tiNzO6Ur44rIqAZKwbcFG8HS3UEoWWc8sI6f0ddr2l_XCMmRtT10VhlMqfktpVCQAAXSZfzqxHLMD-gRUhYmjMq7zocGLwn2GaEuP1frp_2TXrxNw9Q3LjwOS4RyeECTyR9lj-fN8OQ_haOFIf2IwhxaaJsBzaRIfFYHVtiS6RR-WOAt6h7lgYlNarBsx5LXarVURQ8_IijRDe_aECiQICPXxTHv5lA');"></div>
+            <div class="hero__overlay"></div>
+            <div class="hero__tag">LUMÉ Studio</div>
+            <div class="hero__badge">
+              <span class="hero__badge-title">
+                <span class="hero__badge-dot"></span>
+                01 | Essential Collection
+              </span>
+              <span class="hero__badge-sub">Campaign SS26 — Look 04</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 2. CATEGORIES ============ -->
+      <section class="categories section--bg-low">
+        <div class="container">
+          <div class="grid-3">
+            <a class="category-card" data-path="collection" href="#">
+              <div class="category-card__top">
+                <span class="category-card__num">01</span>
+                <span class="category-card__season">SS26</span>
+              </div>
+              <div>
+                <h3 class="category-card__title">Women</h3>
+                <p class="category-card__desc">Tailored coats, sheer organza, and architectural silhouettes.</p>
+              </div>
+              <div class="category-card__cta">
+                <span>Explore</span>
+                <span class="icon">arrow_forward</span>
+              </div>
+            </a>
+
+            <a class="category-card" data-path="collection" href="#">
+              <div class="category-card__top">
+                <span class="category-card__num">02</span>
+                <span class="category-card__season">SS26</span>
+              </div>
+              <div>
+                <h3 class="category-card__title">Men</h3>
+                <p class="category-card__desc">Relaxed suiting, premium knitwear, and unconstructed blazers.</p>
+              </div>
+              <div class="category-card__cta">
+                <span>Explore</span>
+                <span class="icon">arrow_forward</span>
+              </div>
+            </a>
+
+            <a class="category-card" data-path="collection" href="#">
+              <div class="category-card__top">
+                <span class="category-card__num">03</span>
+                <span class="category-card__season">Objects</span>
+              </div>
+              <div>
+                <h3 class="category-card__title">Accessories</h3>
+                <p class="category-card__desc">Sculptural hand-dyed leather, brass accoutrements, and silk carrés.</p>
+              </div>
+              <div class="category-card__cta">
+                <span>Explore</span>
+                <span class="icon">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 3. SELECTED PIECES ============ -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-header__eyebrow">Our Collection</span>
+              <h2 class="section-header__title">Selected Pieces</h2>
+            </div>
+            <a class="section-header__link" data-path="collection" href="#">
+              <span>View All Curations</span>
+              <span class="icon">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid-4">
+
+            <!-- Product 1 -->
+            <div class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Silk Blazer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD118chFnB07NX7wm0IawztTZPFfGf8sWT7JCCYjo9C8C2Vy5TSAwZ0fKcrgHIPMBCu77prKtEK2xZIJogYCugoFKxF-ZyRHVcViL8UgBQaJzjSiGxcCzcj2dg6inhrzZfNvoKI9VwGnmHyM0S5ypvRuMxUc4ISBMSFTeuAUryJC-NcZ1WD1I4s8_Q5rvfWAq8st_ls4ZEO5B6cOImsbXMFnWfZCq3EYIHedaM_BSI">
+                <div class="product__badges"><span class="product__badge">New</span></div>
+                <button class="product__wishlist" type="button" aria-label="Wishlist Silk Blazer"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">Quick View</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h4 class="product__title">Silk Blazer</h4>
+                  <span class="product__season">SS26</span>
+                </div>
+                <p class="product__price">Rp 899.000</p>
+                <div class="product__swatches">
+                  <span class="product__swatch" style="background-color:#f4f1ea;"></span>
+                  <span class="product__swatch" style="background-color:#3c3b39;"></span>
+                  <span class="product__swatch" style="background-color:#a37d54;"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Classic Dress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHD58-BO8UqnfFQs9p9Jo7AYiOfDvMabziNv_K13p2PlUS5P_Xat5QP9Kg_nWvO7rH2KltQYG18JWXsoEGjRq0GIIf7YWyYFBTTpivA2d2o6ysTAIIV82xifES-4WtCR5ldGBRPTdwf97yPK7fXzDx-N4p9mSh_UNzdz84-NoF7BF9VUmofF0ZzNTiN0I67oSw0HpubMoWgQUWh2_JCTP9EZyUmanYShlwaTLwbPU">
+                <div class="product__badges"><span class="product__badge product__badge--secondary">Best Seller</span></div>
+                <button class="product__wishlist" type="button" aria-label="Wishlist Classic Dress"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">Quick View</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h4 class="product__title">Classic Dress</h4>
+                  <span class="product__season">SS26</span>
+                </div>
+                <p class="product__price">Rp 749.000</p>
+                <div class="product__swatches">
+                  <span class="product__swatch" style="background-color:#d8cfc4;"></span>
+                  <span class="product__swatch" style="background-color:#242424;"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Leather Bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARHWRKj895bfbdOUPQCkLzP1Uikl_TUVGRGOC-jyMjUnnAV215nGBXcVgu49sJ7TmOPthdGywiU6QYF94RbMh5ii4sqOW0akrITLas-WhFxzYhMBQaRJsqFUq_p8h9XygccDTgv449TRpRd31pyv9qkY-dY7YSM78_W2Zr6u5NMHNFU6OMw4EAg4vQ8vVwuHqDjQ9zWBXDsyiT4vMn3R1WEPF36XDX_DOLntpVqVY">
+                <div class="product__badges"><span class="product__badge">New</span></div>
+                <button class="product__wishlist" type="button" aria-label="Wishlist Leather Bag"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">Quick View</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h4 class="product__title">Leather Bag</h4>
+                  <span class="product__season">Craft</span>
+                </div>
+                <p class="product__price">Rp 1.299.000</p>
+                <div class="product__swatches">
+                  <span class="product__swatch" style="background-color:#7a5633;"></span>
+                  <span class="product__swatch" style="background-color:#1b1b1b;"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product">
+              <div class="product__media">
+                <img class="product__image" alt="Oversized Coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfsN7zWI_o20c3uo__v2iySc4FD5yoo-ejkU-8wYQMQ1MTiALGNECRBSm2R8JzE6I3cM8NOvKxYW5wtNZ87_RyX7ls1PN-XzDmN5jF6Bv7-U4vuyZEVKh6nuqZwSS4CcfDyq9dm_99moQiXBgUqMLb8_4WTli_jkcZopQ2gFOVCNRgWrhbIaCCrFi61ojPPAZ4m1qGI8QFGdj6i1VjQbKgLMbmkwYP-HgmSnxcEVY">
+                <div class="product__badges"><span class="product__badge product__badge--secondary">Best Seller</span></div>
+                <button class="product__wishlist" type="button" aria-label="Wishlist Oversized Coat"><span class="icon">favorite</span></button>
+                <div class="product__quick"><button type="button">Quick View</button></div>
+              </div>
+              <div class="product__info">
+                <div class="product__title-row">
+                  <h4 class="product__title">Oversized Coat</h4>
+                  <span class="product__season">Outer</span>
+                </div>
+                <p class="product__price">Rp 1.099.000</p>
+                <div class="product__swatches">
+                  <span class="product__swatch" style="background-color:#4a4947;"></span>
+                  <span class="product__swatch" style="background-color:#bfb4a6;"></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 4. PHILOSOPHY ============ -->
+      <section class="section section--bg-container">
+        <div class="container">
+          <div class="philosophy__grid">
+            <div class="philosophy__media">
+              <div class="philosophy__image-frame">
+                <img alt="Artisan tailor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACww7Fs8yGBQED8mTJ7oPHg2LInVntJDK6X3latYTGpbU_aNSlT8HG3YUP6W5ggYdt3HKAAPyolcWhTcv-rxrZuFlxoUvmY6MTaAsdv4FYqSlbkG178hw4nPnhVFW8_GpCQVBZQt8ohvam78HpIjvX4JtHkHV_qn6WbYsRvyWEG5nJOwIqMzA64EMAIQSdz-SmwlWzDa1-axOiPC-pUjRGfIMh-ru_87p3qrKhhm8">
+              </div>
+              <div class="philosophy__inset">
+                <p class="philosophy__inset-quote">"Less, but deliberately exceptional."</p>
+                <span class="philosophy__inset-cite">LUMÉ Manifesto No. 04</span>
+              </div>
+            </div>
+
+            <div class="philosophy__text flex flex-col gap-md">
+              <div class="label-row">
+                <span class="dash"></span>
+                <span class="text-label-sm text-secondary">Our Philosophy</span>
+              </div>
+              <h2 class="philosophy__title">
+                Fashion is not what you wear. <br class="br-desktop">
+                <em>It's who you are.</em>
+              </h2>
+              <div class="philosophy__body">
+                <p>Di LUMÉ, kami percaya bahwa kemewahan sejati berakar pada kesederhanaan yang tak terbantahkan. Setiap helai pakaian diciptakan melalui pemilihan material alami berkualitas tinggi dan pemotongan arsitektural yang abadi melintasi pergantian musim.</p>
+                <p>Kami menolak siklus tren konsumtif yang serba cepat. Pilihan busana Anda adalah dialog hening tentang kepribadian, ketenangan batin, dan penghormatan terhadap detail artistik.</p>
+              </div>
+              <div>
+                <a class="philosophy__link" data-path="about" href="#">
+                  <span>Discover our story</span>
+                  <span class="icon">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 5. LOOKBOOK ============ -->
+      <section class="section">
+        <div class="container">
+          <div class="lookbook">
+            <div class="lookbook__bg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAzI_PeOooTRPaZBKu1sEJ_0AeNM1LNp-n59CLgMYvcte66XXdKQxt7REnD20ObrrHvZa9ji2lEwkh324UNExqzeD0i-bl82UUMYksdPPxKmUh5r7GmkTKhY09jX7-m7742F_aOjnnglKSJiDX2CrPDpVps-nWtyiZeAiLLD1GvETR6l1OfqfuH7bsQ9V3Lb5Ry16cb-qH1B9MpSzI00RZWmFNPacQSzdV7QTFVAL0');"></div>
+            <div class="lookbook__scrim"></div>
+
+            <div class="lookbook__content">
+              <div>
+                <span class="lookbook__tag">Editorial Lookbook</span>
+                <p class="lookbook__quote">"Forms sculpted by natural light and unpretentious grace."</p>
+              </div>
+              <div class="flex flex-col gap-sm">
+                <p class="lookbook__desc">Explore our Spring / Summer Lookbook film and interact with each curated ensemble.</p>
+                <a class="btn btn-light" data-path="lookbook" href="#" style="align-self: flex-start;">
+                  <span>View The Lookbook</span>
+                  <span class="icon">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hotspot hotspot--1">
+              <button class="hotspot__btn" type="button" aria-label="Inspect Trench Coat">
+                <span class="hotspot__dot"></span>
+              </button>
+              <div class="hotspot__pop">
+                <p class="hotspot__pop-label">Outerwear</p>
+                <p class="hotspot__pop-title">Brushed Trench</p>
+                <p class="hotspot__pop-price">Rp 1.490.000</p>
+              </div>
+            </div>
+
+            <div class="hotspot hotspot--2">
+              <button class="hotspot__btn" type="button" aria-label="Inspect Trousers">
+                <span class="hotspot__dot"></span>
+              </button>
+              <div class="hotspot__pop">
+                <p class="hotspot__pop-label">Bottoms</p>
+                <p class="hotspot__pop-title">Fluted Pleated Pant</p>
+                <p class="hotspot__pop-price">Rp 680.000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 6. NEWSLETTER ============ -->
+      <section class="section section--bg-high">
+        <div class="newsletter__inner">
+          <div>
+            <span class="newsletter__eyebrow">Stay In Touch</span>
+            <h2 class="newsletter__title">Be the first to know.</h2>
+          </div>
+          <p class="newsletter__desc">Langganan buletin atelier kami untuk rilis kapsul privat, akses awal ke koleksi terbatas, dan surat kurasi musiman.</p>
+
+          <form class="form-inline" id="newsletter-form">
+            <input type="email" required placeholder="Enter your email address">
+            <button class="btn btn-primary" type="submit">
+              <span>Subscribe</span>
+              <span class="icon btn-icon">arrow_forward</span>
+            </button>
+          </form>
+
+          <p class="newsletter__status" id="newsletter-status">Thank you for subscribing to the LUMÉ Atelier letter.</p>
+
+          <div class="newsletter__meta">
+            <span><span class="icon">lock</span> Discretion Assured</span>
+            <span>•</span>
+            <span>Unsubscribe Anytime</span>
+            <span>•</span>
+            <span>No Marketing Clutter</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__col--brand flex flex-col justify-between gap-md">
+          <div>
+            <span class="footer__brand-name">LUMÉ.</span>
+            <p class="footer__desc">An intimate luxury editorial house crafting mindful sartorial investments. Dedicated to understated permanence, deliberate craftsmanship, and unhurried design.</p>
+          </div>
+          <div>
+            <span class="footer__heading">The Atelier Letter</span>
+            <p class="footer__desc" style="color: var(--color-footer-dim);">Curated seasonal releases, private salons, and design notes.</p>
+            <form class="footer__input-group">
+              <input class="footer__input" type="email" placeholder="Enter your email address">
+              <button class="footer__submit" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer__col--explore">
+          <span class="footer__heading">Explore</span>
+          <ul class="footer__list">
+            <li><a data-path="home" href="#">Home</a></li>
+            <li><a data-path="collection" href="#">Collection</a></li>
+            <li><a data-path="lookbook" href="#">Lookbook</a></li>
+            <li><a data-path="journal" href="#">Journal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col--care">
+          <span class="footer__heading">Customer Care</span>
+          <ul class="footer__list">
+            <li><a data-path="shipping" href="#">Shipping &amp; Delivery</a></li>
+            <li><a data-path="returns" href="#">Exchanges &amp; Returns</a></li>
+            <li><a data-path="size-guide" href="#">Size &amp; Fit Guide</a></li>
+            <li><a data-path="order-status" href="#">Order Status &amp; Tracking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col--legal">
+          <span class="footer__heading">Legal &amp; Company</span>
+          <ul class="footer__list">
+            <li><a data-path="privacy-policy" href="#">Privacy Policy</a></li>
+            <li><a data-path="terms" href="#">Terms of Service</a></li>
+            <li><a data-path="sustainability" href="#">Sustainability Commitment</a></li>
+          </ul>
+          <div style="padding-top: var(--space-md);">
+            <span class="footer__heading" style="color: var(--color-footer-dim); margin-bottom: var(--space-xs);">Connect</span>
+            <div class="footer__socials">
+              <a href="#"><span class="icon">public</span></a>
+              <a href="#"><span class="icon">camera</span></a>
+              <a href="#"><span class="icon">mail</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 LUMÉ. All rights reserved. Made with style &amp; passion.</p>
+        <div class="footer__cities">
+          <span>Paris</span><span>Milan</span><span>New York</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const wishlistButtons = document.querySelectorAll('.product__wishlist');
+      wishlistButtons.forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          const icon = btn.querySelector('.icon');
+          if (!icon) return;
+          const isFilled = (icon.style.fontVariationSettings || '').includes("'FILL' 1");
+          if (isFilled) {
+            icon.style.fontVariationSettings = "'FILL' 0";
+            btn.classList.remove('is-active');
+          } else {
+            icon.style.fontVariationSettings = "'FILL' 1";
+            btn.classList.add('is-active');
+          }
+        });
+      });
+
+      const form = document.getElementById('newsletter-form');
+      const status = document.getElementById('newsletter-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.add('is-visible');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
