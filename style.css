@@ -244,14 +244,13 @@ main > :last-child  { margin-bottom: 0 !important; }
 .gap-md  { gap: var(--space-md); }
 .gap-lg  { gap: var(--space-lg); }
 
-.grid { display: grid; gap: var(--space-md); }
+.grid, .grid-2, .grid-3, .grid-4 { display: grid; gap: var(--space-md); }
 .grid-2 { grid-template-columns: 1fr; }
 .grid-3 { grid-template-columns: 1fr; }
-.grid-4 { grid-template-columns: 1fr; }
+.grid-4 { grid-template-columns: repeat(2, 1fr); row-gap: var(--space-lg); }
 
 @media (min-width: 640px) {
   .grid-2 { grid-template-columns: repeat(2, 1fr); }
-  .grid-4 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (min-width: 1024px) {
   .grid-3 { grid-template-columns: repeat(3, 1fr); }
@@ -4983,4 +4982,63 @@ body.modal-open { overflow: hidden; }
   background-repeat: no-repeat;
   background-position: right 12px center;
   padding-right: 32px;
+}
+/* ===== Fixes ===== */
+
+/* Cegah scroll horizontal (clip tidak merusak position: sticky) */
+body { overflow-x: clip; }
+
+/* Fokus keyboard yang jelas */
+:focus-visible { outline: 2px solid var(--color-secondary); outline-offset: 2px; }
+
+/* Tombol secondary lebih terlihat */
+.btn-secondary { box-shadow: inset 0 0 0 1px var(--color-outline-variant); }
+
+/* Elemen yang sebelumnya meluap di layar kecil */
+.hero__stats { flex-wrap: wrap; }
+.newsletter__meta { flex-wrap: wrap; gap: var(--space-sm) var(--space-md); }
+.product__title-row { flex-wrap: wrap; }
+
+/* Quick View hanya berfungsi dengan hover, sembunyikan di layar sentuh */
+@media (hover: none) { .product__quick { display: none; } }
+
+/* Header di HP */
+@media (max-width: 479px) {
+  .header__actions { gap: var(--space-sm); }
+  .header__actions .avatar { display: none; }
+}
+
+/* Menu mobile (sebelumnya tidak ada navigasi di bawah 1024px) */
+.menu-toggle { display: flex; }
+.mobile-nav {
+  display: none;
+  position: fixed;
+  top: var(--header-height);
+  left: 0; right: 0;
+  z-index: 49;
+  flex-direction: column;
+  padding: var(--space-sm) var(--margin-mobile) var(--space-lg);
+  background-color: var(--color-header-bg);
+  border-bottom: 1px solid var(--color-header-border);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+.mobile-nav.is-open { display: flex; }
+.mobile-nav a {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-header-border);
+  font-size: var(--fs-label-md);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-on-surface-variant);
+}
+.mobile-nav a.is-active { color: var(--color-primary); }
+@media (min-width: 1024px) {
+  .menu-toggle { display: none; }
+  .mobile-nav { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  html { scroll-behavior: auto; }
 }
